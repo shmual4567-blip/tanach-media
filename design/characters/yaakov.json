@@ -1,0 +1,18 @@
+{
+ "name": "יעקב אבינו",
+ "kind": "robe",
+ "faceless": true,
+ "tzadik": true,
+ "head": "cloth",
+ "headColor": "#FAF7F0",
+ "band": "#C9744F",
+ "cloth": "#B3CAE0",
+ "cloth2": "#93AECB",
+ "belt": "#27395F",
+ "beard": "#B9AFA3",
+ "skin": "#F6DEC6",
+ "seed": 47,
+ "id": "yaakov",
+ "status": "pending-approval",
+ "detail": 2
+}

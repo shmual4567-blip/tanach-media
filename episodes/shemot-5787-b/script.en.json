@@ -1,0 +1,190 @@
+{
+ "episode": "shemot-5787-b",
+ "parasha": "שמות",
+ "part": 2,
+ "shabbat": "2027-01-02",
+ "title": "The Burning Bush",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ג א",
+    "שמות ג ב",
+    "שמות ג ג"
+   ],
+   "text": "Moses is walking with the flock in the desert. Suddenly he sees something strange: a bush on fire. The fire burns and burns, but the bush doesn't burn up. Moses says: I have to get closer and see this."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "But what is Moses, who grew up in Pharaoh's house, doing here in the desert with a flock? Let's go back."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ב יא",
+    "רש״י שמות ב יא"
+   ],
+   "text": "Moses grows up, and Pharaoh puts him in charge of his house. But Moses goes out to see his brothers, and sees how hard it is for them. He doesn't just watch from the side. He sets his eyes and his heart on them, and he hurts with them."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ב יא",
+    "שמות ב יב"
+   ],
+   "text": "Then he sees an Egyptian taskmaster beating a Hebrew man. Moses looks this way and that way, sees no one is there, and strikes the Egyptian. The Egyptian dies, and Moses buries him in the sand."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ב יג",
+    "שמות ב יד"
+   ],
+   "text": "The next day he goes out again and sees two Hebrews fighting. One raises his hand against the other. Moses says to him: why are you raising your hand against your friend? And the man answers: who made you judge over us? Do you want to kill me too, like you killed the Egyptian? Moses is afraid: the secret is out."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ב טו",
+    "רש״י שמות ב טו"
+   ],
+   "text": "They inform on him to Pharaoh. Pharaoh wants to kill Moses, but the sword can't harm him. Moses runs far away, to the land of Midian. And there he sits down by a well."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ב טז",
+    "רש״י שמות ב טז",
+    "שמות ב יז",
+    "רש״י שמות ב יז"
+   ],
+   "text": "The priest of Midian has seven daughters. Their father left idol worship, so everyone stayed away from him. The daughters come to the well and fill the troughs to water the flock. Then shepherds come and chase them away. Moses gets up, rescues them, and waters their flock himself."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ב יח",
+    "שמות ב יט",
+    "שמות ב כ",
+    "שמות ב כא"
+   ],
+   "text": "The daughters come home early. Their father asks: why are you back so fast today? They tell him: an Egyptian man saved us from the shepherds, and even drew water for us. And their father says: where is he? Why did you leave him? Call him to eat with us. Moses stays to live there, and marries Zipporah, one of the daughters."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ב כג",
+    "שמות ב כד",
+    "שמות ב כה",
+    "רש״י שמות ב כה"
+   ],
+   "text": "Many years pass. In Egypt, the Jewish people groan from the hard labor, and cry out. And their cry rises up to God Almighty. God Almighty remembers His promise to Abraham, Isaac and Jacob. And He doesn't look away from them."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ג א",
+    "רש״י שמות ג א"
+   ],
+   "text": "Meanwhile, Moses tends the flock of Jethro, his father-in-law. He leads the flock far into the desert, so they won't graze in other people's fields. And that's how he reaches Mount Horeb."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ג ב",
+    "רש״י שמות ג ב",
+    "שמות ג ד",
+    "שמות ג ה"
+   ],
+   "text": "And now we're back in front of the burning bush. God Almighty chose this bush, and not another tree, to say: I am with them in their pain. Moses comes closer, and God Almighty calls to him from the bush: Moses, Moses. And Moses answers: I'm here. And God Almighty says: don't come closer. Take off your shoes, because the place where you stand is holy ground."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ג ו",
+    "שמות ג ז",
+    "שמות ג ח",
+    "שמות ג י"
+   ],
+   "text": "God Almighty says: I am the God of your father, of Abraham, Isaac and Jacob. Moses hides his face, because he's afraid to look. And God Almighty tells him: I have seen the suffering of My people in Egypt. I have heard their cry. I am coming down to save them, and to bring them to a good land, a land flowing with milk and honey. Now go. I am sending you to Pharaoh, to bring the Jewish people out of Egypt."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ג יא",
+    "רש״י שמות ג יא",
+    "שמות ג יב"
+   ],
+   "text": "Moses says: who am I, to go and speak with kings? And God Almighty answers: I will be with you. And this is the sign: when you bring the people out of Egypt, you will serve Me here, on this mountain."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ד א",
+    "שמות ד ב",
+    "שמות ד ג",
+    "שמות ד ד"
+   ],
+   "text": "Moses says: but they won't believe me. God Almighty asks: what's in your hand? A staff. Throw it on the ground. Moses throws it, and the staff becomes a snake! Moses runs from it. And God Almighty says: grab it by the tail. Moses grabs it, and the snake turns back into a staff in his hand."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ד ו",
+    "שמות ד ז",
+    "שמות ד ט"
+   ],
+   "text": "And another sign: put your hand inside your robe. Moses puts it in, takes it out, and the hand is white as snow, sick with leprosy. He puts it in again, takes it out, and the hand is back to normal. And if even that doesn't help, take water from the river and pour it on the ground, and the water will turn into blood."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ד י",
+    "רש״י שמות ד י",
+    "שמות ד יא",
+    "שמות ד יב"
+   ],
+   "text": "For seven whole days God Almighty persuades Moses. And Moses says: I'm not a man of words. It's hard for me to speak. And God Almighty answers: who gave man a mouth? I did. Go, and I will be with your mouth, and teach you what to say."
+  },
+  {
+   "id": 17,
+   "kind": "source",
+   "refs": [
+    "שמות ד יג",
+    "רש״י שמות ד י",
+    "שמות ד יד",
+    "רש״י שמות ד יד",
+    "שמות ד טז",
+    "שמות ד יז"
+   ],
+   "text": "But Moses asks: send someone else. He doesn't want a bigger role than Aaron, his older brother. And God Almighty says: Aaron is already coming out to meet you. And when he sees you, he'll be glad in his heart. Aaron will speak for you to the people. And this staff, take it with you. With it you'll do the signs."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "script.he.json"
+}

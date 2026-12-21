@@ -1,0 +1,22 @@
+{
+ "vayechi-5787-a:video": {
+  "video_id": "jnVF3TpVj3c",
+  "publish_at": "2026-12-20T15:00:00Z",
+  "build": 903248582,
+  "via": "windsor",
+  "thumbnail": "set 2026-12-20 (channel verified)"
+ },
+ "vayechi-5787-a:short1:en": {
+  "video_id": "VQW95pIbKrc",
+  "publish_at": "2026-12-20T21:00:00Z",
+  "build": 903249681,
+  "via": "windsor"
+ },
+ "vayechi-5787-b:video": {
+  "video_id": "xPkXylHtgKE",
+  "publish_at": "2026-12-22T15:00:00Z",
+  "build": 902246119,
+  "via": "windsor",
+  "thumbnail": "set"
+ }
+}

@@ -1,0 +1,33 @@
+name: Narrate episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "episode id", required: true }
+permissions:
+  contents: write
+jobs:
+  narrate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg espeak-ng
+      - run: |
+          pip install -q --upgrade pip
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "blue-onnx @ git+https://github.com/maxmelichov/BlueTTS@6ff5ed0cd2df86803fb7054b7ac2b4a051d33795" kokoro "misaki[en]" soundfile faster-whisper huggingface_hub librosa
+          pip uninstall -y -q spacy-curated-transformers curated-transformers curated-tokenizers || true
+      - name: Narrate
+        run: python pipeline/tts/narrate.py episodes/${{ inputs.episode }} out/${{ inputs.episode }}
+      - name: Release (internal, not for publishing)
+        if: always()
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          cd out/${{ inputs.episode }}
+          for l in he en es; do ffmpeg -loglevel error -y -i track.$l.wav -c:a aac -b:a 160k track.$l.m4a; done
+          tar czf audio-beats.tgz audio
+          T=narration-${{ inputs.episode }}
+          gh release delete $T -y --cleanup-tag 2>/dev/null || true
+          gh release create $T timeline.json backlisten.json track.*.m4a audio-beats.tgz --prerelease --title "Narration ${{ inputs.episode }} (internal)" --notes "קריינות פנימית. לא לפרסום."

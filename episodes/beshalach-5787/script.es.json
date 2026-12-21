@@ -1,0 +1,143 @@
+{
+ "episode": "beshalach-5787",
+ "parasha": "בשלח",
+ "part": 1,
+ "shabbat": "2027-01-23",
+ "style": "story-v5-spoken",
+ "status": "draft-for-owner-approval",
+ "title": "El mar adelante, el Faraón atrás",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יד ט",
+    "שמות יד י",
+    "רש\"י שמות יד ו"
+   ],
+   "text": "Imagínense esto. Adelante, un mar enorme. Y atrás, todo el ejército de Egipto corriendo hacia ellos. Carros, caballos, soldados, y el mismo Faraón al frente. ¿Y el pueblo judío? Atrapado en el medio. Sin ningún lugar adonde ir."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¿Cómo llegaron a esto? Volvamos unos días atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יג יז",
+    "שמות יג יח",
+    "שמות יג כא",
+    "שמות יג כב"
+   ],
+   "text": "El Faraón por fin los dejó ir, y salieron. Pero el Dios de los judíos no los llevó por el camino corto. Los hizo dar la vuelta por el desierto, hacia el mar. De día, una gran nube iba delante de ellos y les mostraba el camino. Y de noche, una columna de fuego iluminaba la oscuridad."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יד ה",
+    "רש\"י שמות יד ה"
+   ],
+   "text": "Mientras tanto, en Egipto. El Faraón había mandado algunos hombres para acompañar al pueblo. Pasan tres días, y ven que el pueblo no piensa volver. Corren al Faraón: ¡Se escaparon! Y el Faraón y sus ministros empiezan a arrepentirse. ¿Qué hicimos? ¡Liberamos a todos nuestros esclavos!"
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יד ו",
+    "שמות יד ז",
+    "שמות יד ח",
+    "שמות יד ט",
+    "רש\"י שמות יד ו"
+   ],
+   "text": "El Faraón no espera. Él mismo prepara su carro, y les dice a sus hombres: Síganme, yo voy primero. Toma seiscientos de sus mejores carros, y todos los demás carros de Egipto, y sale a perseguirlos. Y al final los encuentra, acampando junto al mar."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יד י",
+    "שמות יד יא",
+    "שמות יד יב"
+   ],
+   "text": "Y ahora volvemos a ese momento. El pueblo levanta la cabeza y ve a los egipcios acercándose. Tienen muchísimo miedo, y le gritan al Dios de los judíos. Y a Moisés le dicen: ¿Para esto nos sacaste? ¿Para que muramos acá en el desierto? ¡Era mejor quedarnos como esclavos en Egipto!"
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יד יג",
+    "שמות יד יד",
+    "שמות יד טו",
+    "שמות יד טז"
+   ],
+   "text": "Y Moisés les dice: No tengan miedo. No tienen que hacer nada, el Dios de los judíos va a pelear por ustedes. Y el Dios de los judíos le dice a Moisés: Decile al pueblo que avance. Y vos, levantá tu vara, y extendé la mano sobre el mar."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות יד יט",
+    "שמות יד כ",
+    "רש\"י שמות יד יט",
+    "רש\"י שמות יד כ"
+   ],
+   "text": "Cae la noche. Y la nube, que siempre iba delante de ellos, de repente se pasa atrás. Se para justo en el medio, entre el pueblo y los egipcios, y todas las flechas que tiran los egipcios quedan clavadas en ella. Del lado egipcio, oscuridad y niebla. Del lado del pueblo judío, el fuego ilumina. Y en toda la noche, los egipcios no pueden acercarse."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות יד כא",
+    "שמות יד כב"
+   ],
+   "text": "Moisés extiende la mano sobre el mar. Un viento fuerte sopla toda la noche, y el mar se abre en dos. Y el pueblo judío entra al mar, y camina sobre tierra seca. A la derecha, una pared de agua. Y a la izquierda, una pared de agua."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יד כג",
+    "שמות יד כד",
+    "שמות יד כה",
+    "רש\"י שמות יד כד",
+    "רש\"י שמות יד כה"
+   ],
+   "text": "Los egipcios entran al mar detrás de ellos. Pero hacia la mañana, la tierra debajo de ellos se convierte en barro. Los caballos resbalan, las ruedas de los carros se queman, y los carros casi no se mueven. Y los egipcios dicen: ¡Escapemos de acá! ¡El Dios de los judíos pelea por ellos!"
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יד כו",
+    "שמות יד כז",
+    "שמות יד כח",
+    "רש\"י שמות יד כז"
+   ],
+   "text": "Y Moisés extiende otra vez la mano sobre el mar, y el agua vuelve a su lugar. Los egipcios, en su confusión, corren justo hacia el agua. Y el mar se cierra sobre ellos. Todo el ejército del Faraón. No queda ni uno."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יד כט",
+    "שמות יד ל",
+    "שמות יד לא",
+    "רש\"י שמות יד ל",
+    "שמות יד יג"
+   ],
+   "text": "Y el pueblo judío sale del mar. Las olas tiran a los egipcios a la orilla, y el pueblo ve con sus propios ojos: a esos egipcios no los van a ver nunca más. Ven qué grande es el poder del Dios de los judíos, y creen en el Dios de los judíos, y en Moisés, Su servidor."
+  },
+  {
+   "id": 13,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

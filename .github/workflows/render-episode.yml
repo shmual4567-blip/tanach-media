@@ -1,0 +1,38 @@
+name: Render episode
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "episode id", required: true }
+      fps: { description: "frames per second", required: false, default: "24" }
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - name: Get narration
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          mkdir -p out && cd out
+          gh release download narration-${{ inputs.episode }} -p 'timeline.json' -p 'track.*.m4a'
+      - name: Render video (one visual track for all languages)
+        run: node pipeline/render/episode.js full engine/ep-${{ inputs.episode }}.js out/timeline.json out/video.mp4 ${{ inputs.fps }}
+      - name: Mux languages
+        run: |
+          cd out
+          for l in he en es; do ffmpeg -loglevel error -y -i video.mp4 -i track.$l.m4a -map 0:v -map 1:a -c:v copy -c:a copy -shortest ${{ inputs.episode }}.$l.mp4; done
+          ffmpeg -loglevel error -y -i video.mp4 -i track.he.m4a -i track.en.m4a -i track.es.m4a -map 0:v -map 1:a -map 2:a -map 3:a -c copy \
+            -metadata:s:a:0 language=heb -metadata:s:a:1 language=eng -metadata:s:a:2 language=spa -shortest ${{ inputs.episode }}.multi.mp4
+          for f in *.mp4; do echo "$f $(ffprobe -v error -show_entries format=duration -of csv=p=0 $f)"; done
+      - name: Release (internal review only, not published)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          T=preview-${{ inputs.episode }}
+          gh release delete $T -y --cleanup-tag 2>/dev/null || true
+          gh release create $T out/${{ inputs.episode }}.*.mp4 --prerelease --title "Preview ${{ inputs.episode }} (internal)" --notes "סרטון ניסיון לצפייה פנימית בלבד. לא לפרסום."

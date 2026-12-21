@@ -1,0 +1,179 @@
+{
+ "episode": "vayechi-5787-b",
+ "lang": "es",
+ "title": "Las bendiciones de Jacob",
+ "translated_from": "he",
+ "note": "Owner terms: God/Dios, the Jewish people/el pueblo judío, Bible stories CTA; Latin-American Spanish.",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "בראשית מט א",
+    "רש\"י בראשית מט א"
+   ],
+   "text": "Jacob llama a sus doce hijos. Vengan, reúnanse, quiero contarles qué pasará al final de los días. Pero apenas empieza, el espíritu santo lo deja, y el secreto se le oculta. Entonces, en cambio, empieza a hablarle a cada uno."
+  },
+  {
+   "id": 2,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ג",
+    "בראשית מט ד",
+    "רש\"י בראשית מט ג",
+    "רש\"י בראשית מט ד"
+   ],
+   "text": "Empieza con Rubén, el mayor. Rubén, eres mi primogénito, mi primera fuerza. Podrías haber estado por encima de tus hermanos. Pero te apuraste a enojarte, como agua que corre rápido. Y por eso, no recibirás todo lo que te tocaba."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ה",
+    "בראשית מט ז",
+    "רש\"י בראשית מט ה",
+    "רש\"י בראשית מט ז"
+   ],
+   "text": "Después, Simeón y Leví. Ustedes dos actuaron juntos, con enojo, en la ciudad de Siquem y contra José. Maldito su enojo, es demasiado fuerte. Pero fíjense: Jacob no los maldice a ellos, solo a su enojo. Y por eso los reparte entre todas las tribus, para que no estén juntos."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ח",
+    "רש\"י בראשית מט ח"
+   ],
+   "text": "Ahora le toca a Judá. Y Judá empieza a echarse atrás. Tiene miedo de que su padre le recuerde sus errores. Pero Jacob le habla con cariño: Judá, tú no eres como ellos. Tus hermanos te alabarán. Vencerás a tus enemigos."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ט",
+    "רש\"י בראשית מט ט",
+    "בראשית מט י",
+    "רש\"י בראשית מט י"
+   ],
+   "text": "Eres como un cachorro de león que crece y se hace león. De ti saldrán los reyes del pueblo judío, David y Salomón. Y el reinado no se apartará de ti, hasta que venga el Mesías."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "בראשית מט יא",
+    "רש\"י בראשית מט יא",
+    "בראשית מט יב",
+    "רש\"י בראשית מט יב"
+   ],
+   "text": "Y tu tierra estará llena de vino y de leche. Tantas vides, que podrías atar un burro a una sola vid y cargarlo con todas sus uvas."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "בראשית מט יג",
+    "רש\"י בראשית מט יג"
+   ],
+   "text": "Zabulón. Vivirás junto al mar, junto al puerto, donde llegan los barcos. Serás comerciante."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "בראשית מט יד",
+    "בראשית מט טו",
+    "רש\"י בראשית מט יד",
+    "רש\"י בראשית מט טו"
+   ],
+   "text": "Isacar. Eres como un burro fuerte, que carga un peso grande. Solo que tu carga es la Torá. Cargarás la Torá, y se la enseñarás a todos tus hermanos."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "בראשית מט טז",
+    "בראשית מט יז",
+    "רש\"י בראשית מט טז",
+    "רש\"י בראשית מט יז"
+   ],
+   "text": "Dan. Pelearás por tu pueblo. De ti saldrá Sansón, que peleará contra los filisteos. Serás como una serpiente en el camino, que muerde al caballo en el talón, y el jinete cae hacia atrás."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כ",
+    "רש\"י בראשית מט כ",
+    "בראשית מט כא",
+    "רש\"י בראשית מט כא"
+   ],
+   "text": "Aser. Tu tierra tendrá tantos olivos que el aceite correrá como un manantial. Y Neftalí. Eres como una cierva que corre rápido. En tu tierra, la fruta madura rápido."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כב",
+    "רש\"י בראשית מט כב",
+    "בראשית מט כג",
+    "רש\"י בראשית מט כג",
+    "בראשית מט כד",
+    "רש\"י בראשית מט כד"
+   ],
+   "text": "Y luego, José. José, tienes una gracia especial. Pero cuánto pasaste. Tus hermanos pelearon contigo, Potifar y su esposa te mandaron a la cárcel. Y aun así seguiste fuerte. Dios, el Dios de Jacob, te ayudó, y de ahí llegaste a ser un líder."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כה",
+    "בראשית מט כו",
+    "רש\"י בראשית מט כה"
+   ],
+   "text": "Cuando la esposa de Potifar quiso hacerte pecar, tu corazón siguió con Dios. Por eso mis bendiciones, más fuertes aún que las de mis padres, estarán sobre tu cabeza."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כז",
+    "רש\"י בראשית מט כז"
+   ],
+   "text": "Y al final, Benjamín. Eres como un lobo, fuerte y rápido. De ti saldrá el rey Saúl, que vencerá a los enemigos de alrededor."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כח",
+    "רש\"י בראשית מט כח"
+   ],
+   "text": "Así, cada uno recibió una bendición solo para él. Y al mismo tiempo, todos quedaron incluidos en las bendiciones de todos."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כט",
+    "בראשית מט ל",
+    "בראשית מט לא"
+   ],
+   "text": "Luego les pide a todos: Entiérrenme con mis padres, en la cueva de Majpelá, en Canaán. Allí están Abraham y Sara, Isaac y Rebeca. Y allí enterré a Lea."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "בראשית מט לג",
+    "רש\"י בראשית מט לג"
+   ],
+   "text": "Jacob termina de hablar con sus hijos. Recoge los pies en la cama, y se reúne con su pueblo. Y fíjense: la Torá no dice que Jacob murió. Y los sabios dicen: Jacob nuestro padre no murió."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

@@ -1,0 +1,165 @@
+{
+ "episode": "vaera-5787-a",
+ "parasha": "וארא",
+ "part": 1,
+ "shabbat": "2027-01-09",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "La vara que se tragó a todas",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ז י",
+    "רש״י שמות ז י"
+   ],
+   "text": "Ante el Faraón, rey de Egipto, están parados dos hermanos ancianos. Aarón tira su vara al piso, y de repente la vara se mueve. Se convirtió en una serpiente."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¿Cómo llegamos a este momento? Volvamos un poco atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ו ב",
+    "רש״י שמות ו ב",
+    "שמות ו ו",
+    "שמות ו ז",
+    "שמות ו ח",
+    "שמות ו ה"
+   ],
+   "text": "El Dios de los judíos le habla a Moisés y le dice: Yo cumplo lo que prometo. Se lo prometí a Abraham, a Isaac y a Jacob, y no me olvido. Los voy a sacar del trabajo duro, los voy a salvar, ustedes van a ser mi pueblo, y los voy a llevar a la tierra que prometí."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ו ט",
+    "רש״י שמות ו ט"
+   ],
+   "text": "Moisés corre a contárselo al pueblo. Pero no lo escuchan. No porque no quieran. El trabajo es tan duro que ni siquiera pueden respirar hondo. No tienen fuerzas para escuchar palabras de consuelo."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ו י",
+    "שמות ו יא",
+    "שמות ו יב",
+    "רש״י שמות ו יב"
+   ],
+   "text": "Y el Dios de los judíos le dice a Moisés: Andá al Faraón, y decile que deje ir al pueblo judío. Moisés responde: Si mi propio pueblo no me escucha, ¿cómo me va a escuchar el Faraón? Y además, me cuesta hablar."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ו יג",
+    "רש״י שמות ו יג"
+   ],
+   "text": "Entonces el Dios de los judíos le suma a Aarón, su hermano, para que sea su boca. Y el Dios de los judíos les pide a los dos: guíen al pueblo con suavidad, y tengan paciencia con ellos."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ו כ",
+    "שמות ו טז",
+    "שמות ו יח"
+   ],
+   "text": "Estos dos hermanos, Moisés y Aarón, son hijos de Amram y Iojeved, de la tribu de Leví."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ז א",
+    "רש״י שמות ז א",
+    "שמות ז ב"
+   ],
+   "text": "El Dios de los judíos le dice a Moisés: Ante el Faraón, vos vas a ser como un juez. Vas a decir todo lo que yo te ordene, y Aarón le va a hablar al Faraón por vos."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ז ג",
+    "שמות ז ד",
+    "שמות ז ה"
+   ],
+   "text": "Pero sepan esto: el Faraón no los va a escuchar. Voy a hacer grandes señales y maravillas en Egipto. Y al final, cuando saque a mi pueblo, todo Egipto va a saber que yo soy el Dios de los judíos."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ז ו",
+    "שמות ז ז"
+   ],
+   "text": "Moisés tiene ochenta años, Aarón ochenta y tres. Y hacen exactamente lo que el Dios de los judíos dijo."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ז ח",
+    "שמות ז ט",
+    "רש״י שמות ז ט"
+   ],
+   "text": "El Dios de los judíos los prepara: el Faraón les va a decir, muéstrenme una señal de que alguien los mandó. Entonces Aarón va a tirar su vara."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ז י"
+   ],
+   "text": "Y eso es justo lo que pasa. Delante del Faraón y de todos sus ministros, la vara de Aarón se convierte en serpiente."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ז יא",
+    "רש״י שמות ז יא"
+   ],
+   "text": "Pero el Faraón llama a sus sabios y a sus hechiceros. Susurran sus conjuros, y hacen exactamente lo mismo."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ז יב",
+    "רש״י שמות ז יב"
+   ],
+   "text": "Cada uno tira su vara, y todas las varas se convierten en serpientes. Entonces la serpiente de Aarón vuelve a ser vara. Y la vara de Aarón se traga todas sus varas."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ז יג"
+   ],
+   "text": "Y aun así, el corazón del Faraón sigue duro, y no escucha. Tal como el Dios de los judíos había dicho."
+  },
+  {
+   "id": 16,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Así que el Faraón no escucha. Pero esto es solo el comienzo. La próxima vez, Moisés lo va a estar esperando junto al Nilo."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

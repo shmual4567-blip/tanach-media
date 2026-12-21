@@ -1,0 +1,160 @@
+{
+ "episode": "bo-5787-c",
+ "parasha": "בא",
+ "part": 3,
+ "shabbat": "2027-01-16",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Por fin libres",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יב ל",
+    "שמות יב לא",
+    "רש״י שמות יב לא"
+   ],
+   "text": "En medio de la noche, el Faraón, rey de Egipto, va de puerta en puerta por la ciudad, gritando: ¿Dónde está Moisés? ¿Dónde está Aarón?"
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¿Qué pasó esa noche? Volvamos un momento atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יב כט",
+    "רש״י שמות יב כט"
+   ],
+   "text": "A medianoche, el Dios de los judíos golpea a todo primogénito en Egipto. Desde el primogénito del Faraón, que se sienta en su trono, hasta el primogénito del cautivo en la cárcel. El mismo Faraón también era primogénito, pero quedó vivo. El Dios de los judíos lo dejó vivir, para que viera el poder del Dios de los judíos en el Mar Rojo."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יב ל",
+    "רש״י שמות יב ל"
+   ],
+   "text": "El Faraón se levanta en medio de la noche. Va de casa en casa y despierta a sus ministros. Y un gran grito sube de todo Egipto, porque no hay casa sin un muerto."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יב לא",
+    "רש״י שמות יב לא"
+   ],
+   "text": "Y llama a Moisés y a Aarón, en medio de la noche: Levántense, salgan de entre mi pueblo. Ustedes y también los chicos. Vayan a servir al Dios de los judíos, tal como pidieron."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יב לב",
+    "רש״י שמות יב לב"
+   ],
+   "text": "Llévense también las ovejas y las vacas, como dijeron. Y bendíganme a mí también. Recen por mí para que no me muera, porque yo también soy primogénito."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יב לג",
+    "רש״י שמות יב לג"
+   ],
+   "text": "Y todos los egipcios presionan al pueblo para que se apure y se vaya. Dicen: Si se quedan, nos vamos a morir todos."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות יב לד",
+    "רש״י שמות יב לד"
+   ],
+   "text": "No hay tiempo. El pueblo toma la masa antes de que leude, la envuelve en su ropa, y la carga sobre los hombros. Tenían muchos animales, pero la matzá la cargaron ellos mismos. Así de mucho amaban el mandamiento."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות יב לה",
+    "שמות יב לו",
+    "רש״י שמות יב לו"
+   ],
+   "text": "Les piden a los egipcios plata, oro y ropa, como Moisés les dijo. Y los egipcios les dan, incluso más de lo que pidieron."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יב לז",
+    "רש״י שמות יב לז"
+   ],
+   "text": "Y el pueblo judío sale de viaje. De Ramsés a Sucot. Unos seiscientos mil hombres a pie, sin contar a los chicos."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יב לח",
+    "רש״י שמות יב לח"
+   ],
+   "text": "Y con ellos mucha gente de otros pueblos, que se sumó. Y ovejas y vacas, muchísimos animales."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יב לט",
+    "רש״י שמות יב לט"
+   ],
+   "text": "En el camino hornean la masa, y sale matzá. Porque no hubo tiempo para que la masa leudara. Y ni siquiera prepararon comida para el viaje. Simplemente confiaron en el Dios de los judíos, y lo siguieron al desierto."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות יב מ",
+    "שמות יב מא",
+    "רש״י שמות יב מא",
+    "רש״י שמות יב מ"
+   ],
+   "text": "Cuatrocientos treinta años después de la promesa a Abraham, ese mismo día, todo el pueblo del Dios de los judíos sale de Egipto. En cuanto llegó el momento, el Dios de los judíos no los demoró ni un parpadeo."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות יב מב",
+    "רש״י שמות יב מב"
+   ],
+   "text": "Esta es una noche que el Dios de los judíos estaba esperando. Una noche en la que cumplió la promesa que le hizo a Abraham: En esta noche, voy a redimir a tus hijos."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות יב נא"
+   ],
+   "text": "Y ese mismo día, el Dios de los judíos saca al pueblo judío de la tierra de Egipto."
+  },
+  {
+   "id": 16,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¡Son libres! Pero la historia todavía no terminó. ¿Qué va a pasar en el camino? Lo vamos a ver en la próxima historia."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

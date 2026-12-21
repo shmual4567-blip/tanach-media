@@ -1,0 +1,173 @@
+{
+ "episode": "bo-5787-b",
+ "parasha": "בא",
+ "part": 2,
+ "shabbat": "2027-01-16",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Blood on the Door",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יב כב",
+    "שמות יב כג"
+   ],
+   "text": "In every home of the Jewish people, they take a bunch of a plant, dip it in blood, and touch the doorway of the house. Both sides of the door, and the top. Tonight, this blood will protect them."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Why blood on the door? Let's go back."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יא א"
+   ],
+   "text": "God Almighty tells Moses: One more plague I will bring on Pharaoh and on Egypt. And after that, he will send you out. He himself will drive you out of here."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יא ב",
+    "רש״י שמות יא ב",
+    "שמות יא ג"
+   ],
+   "text": "And God Almighty asks: Please tell the people to ask the Egyptians for vessels of silver and vessels of gold. Because God Almighty promised Abraham that his children would leave with great wealth. And God Almighty gives the people favor in the eyes of the Egyptians, and Moses becomes a very important man in their eyes."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יא ד",
+    "רש״י שמות יא ד",
+    "שמות יא ה"
+   ],
+   "text": "Moses, while still standing before Pharaoh, tells him: Around midnight, God Almighty will pass through Egypt. And every firstborn in Egypt will die. From Pharaoh's firstborn to the firstborn of the maid who grinds at the millstone. And also the firstborn of the animals."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יא ו",
+    "שמות יא ז"
+   ],
+   "text": "There will be a great cry in all of Egypt, like there never was. But among the Jewish people, not even a dog will bark."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יא ח",
+    "רש״י שמות יא ח"
+   ],
+   "text": "And all your ministers will come to me, bow down and say: Go out, you and all your people. And Moses leaves Pharaoh, very angry."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות יב א",
+    "שמות יב ב",
+    "רש״י שמות יב ב"
+   ],
+   "text": "God Almighty speaks to Moses and Aaron. Rashi tells us that God Almighty showed Moses the new moon, and said: This month will be for you the first month of the year."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות יב ג",
+    "שמות יב ה",
+    "שמות יב ו",
+    "רש״י שמות יב ו"
+   ],
+   "text": "On the tenth of the month, each family takes a lamb. A lamb without any blemish, one year old. They keep it and check it until the fourteenth of the month, and then they slaughter it, toward evening."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יב ז",
+    "שמות יב ח",
+    "רש״י שמות יב ח"
+   ],
+   "text": "They take some of the blood, and put it on both sides of the doorway and on the top. And at night they eat the meat roasted on the fire, with matzah and bitter herbs. Bitter herbs, to remember how the Egyptians made their lives bitter."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יב יא",
+    "רש״י שמות יב יא"
+   ],
+   "text": "And they eat ready for the road. Belt tied, shoes on their feet, staff in hand. They eat quickly. And it is called Passover, because God Almighty passes over the homes of the Jewish people."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יב יב",
+    "שמות יב יג",
+    "רש״י שמות יב יג"
+   ],
+   "text": "That night, God Almighty passes through Egypt and strikes every firstborn. And the blood will be a sign for you. God Almighty says: I will see that you are busy with my commandments, and I will pass over you."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות יב כא",
+    "רש״י שמות יב כא"
+   ],
+   "text": "Moses calls the elders of the Jewish people: Whoever has sheep, let him take from his own. And whoever doesn't, let him buy one in the market."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות יב כב",
+    "רש״י שמות יב כב"
+   ],
+   "text": "And take a bunch of hyssop, dip it in the blood, and touch the doorway. And no one goes out the door of his house until morning."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות יב כו",
+    "שמות יב כז",
+    "רש״י שמות יב כז"
+   ],
+   "text": "And Moses says: And when your children ask, what is this? Tell them: This is the Passover offering to God Almighty, who passed over the homes of the Jewish people in Egypt. And the people bow down, because they hear good news: the redemption, the land, and the children they will still have."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות יב כח",
+    "רש״י שמות יב כח"
+   ],
+   "text": "And the Jewish people go and do exactly what God Almighty commanded. They don't miss a single detail."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Everything is ready. The blood on the doors, the lamb on the fire. And now, midnight is coming."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

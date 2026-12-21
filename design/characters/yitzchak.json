@@ -1,0 +1,18 @@
+{
+ "name": "יצחק אבינו",
+ "kind": "robe",
+ "faceless": true,
+ "tzadik": true,
+ "head": "cloth",
+ "headColor": "#FAF7F0",
+ "band": "#7E8B63",
+ "cloth": "#A7B38A",
+ "cloth2": "#7E8B63",
+ "belt": "#8A5A3B",
+ "beard": "#E2DDD3",
+ "skin": "#EAC6A3",
+ "seed": 43,
+ "id": "yitzchak",
+ "status": "pending-approval",
+ "detail": 2
+}

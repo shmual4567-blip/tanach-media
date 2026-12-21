@@ -1,0 +1,180 @@
+{
+ "episode": "vaera-5787-c",
+ "parasha": "וארא",
+ "part": 3,
+ "shabbat": "2027-01-09",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Fire and Hail",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ט כג",
+    "שמות ט כד",
+    "רש״י שמות ט כד"
+   ],
+   "text": "Heavy hail falls on Egypt, with thunder. And inside the hail, fire. Fire and ice, together. They don't put each other out. They make peace with each other, to do what God Almighty wants."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "But before the hail, there were three more plagues. Let's go back."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ח טז",
+    "שמות ח יז",
+    "רש״י שמות ח יז"
+   ],
+   "text": "Once again Moses comes to Pharaoh in the morning: Let my people go. If not, I am sending against you a mix of all kinds of wild creatures. Snakes, scorpions, wild beasts."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ח יח",
+    "רש״י שמות ח יח"
+   ],
+   "text": "But in the land of Goshen, where the Jewish people live, there won't be a single one. God Almighty makes a difference between the Egyptians and His people."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ח כ"
+   ],
+   "text": "And the creatures come. They enter Pharaoh's house, the houses of his ministers, and they ruin the whole land."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ח כד",
+    "שמות ח כה",
+    "שמות ח כו",
+    "רש״י שמות ח כו",
+    "שמות ח כז",
+    "רש״י שמות ח כז",
+    "שמות ח כא",
+    "שמות ח כב",
+    "שמות ח כג"
+   ],
+   "text": "Pharaoh calls Moses and Aaron: Go offer sacrifices to God Almighty, but here, inside Egypt. Moses says: That won't work. We have to go to the desert. And Pharaoh agrees: Fine, the desert, just not too far. Pray for me. Moses goes out and prays hard. And the creatures simply leave. They don't die, they leave. Not one stays behind."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ח כח",
+    "רש״י שמות ח כח"
+   ],
+   "text": "And Pharaoh? Once again he doesn't keep his word."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ט ג",
+    "שמות ט ו",
+    "שמות ט ז"
+   ],
+   "text": "The next plague: a terrible disease on the animals of Egypt, the horses, the camels, the cattle and the sheep. All the animals in the fields die. And those of the Jewish people? Not one dies. Pharaoh sends people to check, and sees it's true. But his heart stays hard."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ט ח",
+    "שמות ט ט",
+    "שמות ט י",
+    "שמות ט יא"
+   ],
+   "text": "So Moses and Aaron take handfuls of soot from the furnace, and Moses throws it toward the sky, in front of Pharaoh. The soot spreads over all of Egypt and turns into painful sores on the body. Even the sorcerers suffer so much that they can't stand before Moses."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ט יג",
+    "שמות ט יח",
+    "שמות ט יט"
+   ],
+   "text": "Then Moses warns Pharaoh: Tomorrow at this time, heavy hail will fall, like Egypt has never seen. Bring the people and the animals in from the fields."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ט כ",
+    "שמות ט כא"
+   ],
+   "text": "Some Egyptians are afraid, and bring their servants and animals inside. Others don't care, and leave everything outside."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ט כב",
+    "שמות ט כג"
+   ],
+   "text": "Moses raises his staff to the sky, and the hail begins."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ט כה",
+    "שמות ט כו"
+   ],
+   "text": "The hail breaks the trees, wrecks the fields, and strikes everything left outside. Only in the land of Goshen, where the Jewish people live, there is no hail at all."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ט כז",
+    "שמות ט כח"
+   ],
+   "text": "And Pharaoh calls Moses and Aaron and says: I have sinned. God Almighty is right, and my people and I are wicked. Pray for this to stop, and I will let you go."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ט כט",
+    "רש״י שמות ט כט",
+    "שמות ט לג",
+    "רש״י שמות ט לג"
+   ],
+   "text": "Moses goes out of the city, spreads his hands to the sky and prays. And everything stops. The thunder, the hail, the rain. Even the hailstones already in the air never reach the ground."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ט לד",
+    "שמות ט לה"
+   ],
+   "text": "And Pharaoh? As soon as it's quiet again, he hardens his heart once more and doesn't let the Jewish people go. Just as God Almighty told Moses."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Seven plagues have already struck Egypt. And Pharaoh still won't give up. What happens now? We'll see in the next story."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

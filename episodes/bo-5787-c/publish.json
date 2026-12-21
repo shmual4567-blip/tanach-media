@@ -1,0 +1,96 @@
+{
+ "episode": "bo-5787-c",
+ "part": 3,
+ "status": "see publish/approvals.json",
+ "default_language": "en",
+ "category": "Education",
+ "made_for_kids": false,
+ "synthetic_content_disclosure": true,
+ "schedule": {
+  "timezone": "America/Argentina/Buenos_Aires",
+  "publish_at": "2027-01-14T12:00",
+  "note": "שבוע פרשת בא (שבת 16.1.2027): ראשון 10.1, שלישי 12.1, חמישי 14.1."
+ },
+ "audio_tracks": {
+  "en": "main audio of the uploaded video",
+  "he": "owner adds as audio track in YouTube Studio (API cannot)",
+  "es": "owner adds as audio track in YouTube Studio (API cannot)"
+ },
+ "title": {
+  "he": "יוצאים לחופשי | בא, חלק ג׳",
+  "en": "Free at Last | Bo, Part 3",
+  "es": "Por fin libres | Bo, parte 3"
+ },
+ "description": {
+  "he": "בחצות הלילה, פרעה בעצמו מחפש את משה. ועם ישראל יוצא ממצרים, עם הבצק על הכתפיים.\n\nמקורות: שמות יב, כט – נא, ופירוש רש״י.\n\nנוסח המקרא ופירוש רש״י: ויקיטקסט, CC BY-SA 4.0. קריינות: BlueTTS (MIT, קול מ-LibriTTS-R, CC BY 4.0) ו-Kokoro-82M (Apache-2.0).\nהסרטון הופק בעזרת בינה מלאכותית (ציור, קריינות ותרגום), ונבדק מול המקורות.",
+  "en": "At midnight, Pharaoh himself searches for Moses. And the Jewish people leave Egypt, with the dough on their shoulders.\n\nSources: Exodus 12:29 – 51, with Rashi.\n\nTorah text and Rashi: Hebrew Wikisource, CC BY-SA 4.0. Narration: BlueTTS (MIT, voice from LibriTTS-R, CC BY 4.0) and Kokoro-82M (Apache-2.0).\nMade with the help of AI (drawing, narration and translation) and checked against the sources.",
+  "es": "A medianoche, el mismo Faraón busca a Moisés. Y el pueblo judío sale de Egipto, con la masa sobre los hombros.\n\nFuentes: Éxodo 12:29 – 51, con Rashi.\n\nTexto de la Torá y Rashi: Wikisource en hebreo, CC BY-SA 4.0. Narración: BlueTTS (MIT, voz de LibriTTS-R, CC BY 4.0) y Kokoro-82M (Apache-2.0).\nHecho con ayuda de inteligencia artificial (dibujo, narración y traducción) y verificado con las fuentes."
+ },
+ "tags": {
+  "he": [
+   "פרשת השבוע",
+   "בא",
+   "סיפורי תורה",
+   "משה רבינו",
+   "יציאת מצרים",
+   "מצה",
+   "פסח"
+  ],
+  "en": [
+   "Torah stories",
+   "Bible stories",
+   "Exodus",
+   "Bo",
+   "Exodus",
+   "Passover",
+   "matzah"
+  ],
+  "es": [
+   "historias de la Biblia",
+   "Éxodo",
+   "Torá",
+   "Bo",
+   "Éxodo",
+   "Pésaj",
+   "matzá"
+  ]
+ },
+ "thumbnail": "thumbs/thumb.en-es.png",
+ "thumb": {
+  "beat": 15,
+  "p": 0.6,
+  "scale": 1.25,
+  "dx": -200,
+  "dy": -160,
+  "en": [
+   "Free",
+   "at Last"
+  ],
+  "es": [
+   "Por fin",
+   "libres"
+  ],
+  "badge": "Bo · Part 3 · Parte 3"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "beats": [
+    1,
+    4,
+    5
+   ],
+   "title": {
+    "he": "פרעה מחפש את משה באמצע הלילה",
+    "en": "Pharaoh Searches for Moses at Midnight",
+    "es": "El Faraón busca a Moisés a medianoche"
+   },
+   "publish_at": "2027-01-14T18:00",
+   "langs": [
+    "he",
+    "en",
+    "es"
+   ]
+  }
+ ]
+}

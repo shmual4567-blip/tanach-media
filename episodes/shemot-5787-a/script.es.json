@@ -1,0 +1,184 @@
+{
+ "episode": "shemot-5787-a",
+ "parasha": "שמות",
+ "part": 1,
+ "shabbat": "2027-01-02",
+ "title": "¿Por qué el Faraón tiró al Nilo hasta a los bebés egipcios?",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ב ג",
+    "שמות ב ד"
+   ],
+   "text": "A la orilla del río, entre los juncos, hay una pequeña canasta. Y adentro hay un bebé. Desde lejos, su hermana mira: ¿qué le va a pasar?"
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¿Cómo llegó un bebé tan chiquito solo al río? Volvamos un poco atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות א א",
+    "שמות א ו",
+    "שמות א ז",
+    "רש״י שמות א ז"
+   ],
+   "text": "Jacob bajó a Egipto con toda la familia, setenta personas. Pasaron los años. José murió, murieron todos sus hermanos, toda esa generación. Pero la familia no paraba de crecer. Las madres tenían seis bebés de una vez, y todo Egipto se llenó del pueblo judío."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות א ח",
+    "רש״י שמות א ח",
+    "שמות א ט",
+    "שמות א י"
+   ],
+   "text": "Entonces se levanta en Egipto un rey nuevo. Y hace como si no supiera quién es José. Le dice a su pueblo: miren cuántos son. Pensemos qué hacer con ellos antes de que sean más. Si viene una guerra, se pueden unir a nuestros enemigos."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות א יא",
+    "שמות א יג",
+    "רש״י שמות א יג",
+    "שמות א יד",
+    "רש״י שמות א יא"
+   ],
+   "text": "Así que los egipcios ponen jefes sobre ellos y los obligan a trabajar. Construyen para el Faraón ciudades de depósito, Pitón y Ramsés. Barro, ladrillos y trabajo en el campo. Un trabajo duro que rompe el cuerpo."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות א יב",
+    "רש״י שמות א יב"
+   ],
+   "text": "Pero cuanto más los hacen sufrir, más se multiplican. Los egipcios dicen: que no crezcan. Y el Dios de los judíos dice: sí van a crecer. Los egipcios ya no los soportan. Son como espinas en sus ojos."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות א טו",
+    "רש״י שמות א טו",
+    "שמות א טז",
+    "רש״י שמות א טז"
+   ],
+   "text": "Entonces el Faraón llama a las dos parteras hebreas, Sifrá y Fúa. En realidad son Jocabed y Miriam. Y les dice: si nace un varón, mátenlo. Si es niña, que viva. ¿Por qué solo los varones? Porque los astrólogos del Faraón le dijeron: está por nacer un niño que va a salvar al pueblo judío, sacarlo de Egipto y liberarlo."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות א יז",
+    "רש״י שמות א יז",
+    "שמות א יח",
+    "שמות א יט",
+    "שמות א כ",
+    "שמות א כא",
+    "רש״י שמות א כא"
+   ],
+   "text": "Pero las parteras temen al Dios de los judíos, y no hacen lo que dijo el Faraón. Al contrario, hasta les dan agua y comida a los bebés. El Faraón las llama: ¿por qué los dejan vivir? Y ellas responden: las mujeres hebreas no son como las egipcias. Cuando llegamos, ya dieron a luz. Y el Dios de los judíos les hace bien: de sus familias salen sacerdotes, levitas y reyes."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות א כב",
+    "רש״י שמות א כב"
+   ],
+   "text": "Entonces el Faraón hace algo terrible. Un día, sus astrólogos vienen y le dicen: hoy nació el niño que va a sacar al pueblo judío de Egipto. Pero hay un problema: no sabemos si nació entre los egipcios o entre los hebreos. Solo vemos que al final, algo malo le va a pasar por el agua. Así que el Faraón ordena: todo varón que nazca hoy, tírenlo al Nilo. ¡Hasta los bebés egipcios! El Faraón está dispuesto a matar incluso a los niños de su propio pueblo, solo para que ese niño no crezca."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ב א",
+    "רש״י שמות ב א"
+   ],
+   "text": "En ese tiempo, un hombre de la tribu de Leví se había separado de su esposa por el decreto del Faraón. Pero vuelve con ella, y se casa con ella otra vez."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ב ב",
+    "רש״י שמות ב ב"
+   ],
+   "text": "Y les nace un hijo. Y fíjense: es justo el día del que hablaban los astrólogos. Este bebé es Moisés. El mismo Moisés que un día va a sacar al pueblo judío de Egipto. En el momento en que nace, toda la casa se llena de luz. Su madre lo esconde tres meses."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ב ג",
+    "רש״י שמות ב ג"
+   ],
+   "text": "Pero los egipcios contaron los días, y lo están buscando. Ella ya no puede esconderlo. Entonces toma una canastita de juncos, la cubre con brea por fuera y con barro por dentro, para que el bebé no sienta el mal olor de la brea. Pone al niño adentro, y la deja entre los juncos, a la orilla del río."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ב ה",
+    "רש״י שמות ב ה"
+   ],
+   "text": "Entonces baja al río, a bañarse, la hija del Faraón. Sí, la hija del mismo Faraón que quiere matar a todos los bebés. Ve la canasta entre los juncos y estira la mano. Y su brazo, por un milagro, se alarga y se alarga hasta llegar a la canasta."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ב ו"
+   ],
+   "text": "Abre la canasta y ve a un nene llorando. Su corazón se llena de compasión. Y dice: este es uno de los niños hebreos."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ב ז",
+    "רש״י שמות ב ז",
+    "שמות ב ח",
+    "רש״י שמות ב ח",
+    "שמות ב ט"
+   ],
+   "text": "El bebé no quiere mamar de ninguna nodriza egipcia. Entonces su hermana se acerca: ¿quiere que le traiga una nodriza de las hebreas? La hija del Faraón dice: ve. Ella corre rápido, y trae a la madre del bebé. Y la hija del Faraón le dice: llévate al niño, amamántalo por mí, y yo te voy a pagar."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ב י"
+   ],
+   "text": "El niño crece, y su madre lo lleva a la hija del Faraón. Y él es para ella como un hijo. Ella lo llama Moisés, porque lo sacó del agua."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [
+    "שמות ב י",
+    "רש״י שמות א כב"
+   ],
+   "text": "Ahora piensen en esto. El Faraón mató a tantos bebés, hasta egipcios, solo para que este niño no creciera. ¿Y quién lo salva del agua? ¡La propia hija del Faraón! Y lo cría dentro del palacio del Faraón, delante de sus narices. Y este niño, Moisés, va a crecer y va a sacar al pueblo judío de Egipto."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ],
+ "lang": "es",
+ "translated_from": "script.he.json"
+}

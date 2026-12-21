@@ -1,0 +1,178 @@
+{
+ "episode": "bo-5787-a",
+ "parasha": "בא",
+ "part": 1,
+ "shabbat": "2027-01-16",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Tres días de oscuridad",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות י כב",
+    "רש״י שמות י כב",
+    "שמות י כג",
+    "רש״י שמות י כא"
+   ],
+   "text": "Oscuridad. No la oscuridad de la noche. Una oscuridad tan pesada que no ves a tu propio hermano parado al lado tuyo, y nadie se levanta de su lugar. Y dura tres días. Pero en las casas del pueblo judío, hay luz."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¿Cómo llegó Egipto a esta situación? Volvamos un poco atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות י א",
+    "שמות י ב"
+   ],
+   "text": "El Dios de los judíos le dice a Moisés: Andá al Faraón. Yo endurecí su corazón, para mostrar mis señales. Y para que ustedes les cuenten a sus hijos y a sus nietos lo que hice en Egipto."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות י ג",
+    "רש״י שמות י ג",
+    "שמות י ד",
+    "שמות י ה"
+   ],
+   "text": "Moisés y Aarón van al Faraón: ¿Hasta cuándo te vas a negar a bajar la cabeza ante el Dios de los judíos? Dejá ir al pueblo. Si no, mañana van a venir langostas. Tantas que no se va a ver el suelo. Y se van a comer todo lo que quedó después del granizo."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות י ו"
+   ],
+   "text": "Las langostas van a llenar tus casas y las casas de todos los egipcios. Y Moisés se da vuelta y se va."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות י ז",
+    "רש״י שמות י ז"
+   ],
+   "text": "Y los ministros del Faraón ya no aguantan más. Le dicen: ¿Hasta cuándo este hombre nos va a traer problemas? ¡Dejalos ir! ¿Todavía no entendés que Egipto se está destruyendo?"
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות י ח",
+    "שמות י ט",
+    "שמות י י",
+    "שמות י יא",
+    "רש״י שמות י יא"
+   ],
+   "text": "El Faraón hace volver a Moisés y a Aarón: ¿Quién exactamente va a ir? Moisés responde: Todos. Los jóvenes y los viejos, los hijos y las hijas, las ovejas y las vacas. El Faraón dice: No. Solo van los hombres. Y los echan afuera."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות י יב",
+    "שמות י יג",
+    "רש״י שמות י יג"
+   ],
+   "text": "Moisés extiende su vara sobre Egipto, y el Dios de los judíos trae un viento del este. Todo el día y toda la noche. Y a la mañana, el viento trae las langostas."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות י יד",
+    "שמות י טו"
+   ],
+   "text": "Las langostas cubren todo Egipto. La tierra se oscurece de tantas langostas. Se comen cada planta y cada fruta que quedó después del granizo. No queda nada verde en todo Egipto."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות י טז",
+    "שמות י יז"
+   ],
+   "text": "El Faraón se apura a llamar a Moisés y a Aarón: Pequé contra el Dios de los judíos y contra ustedes. Perdónenme solo esta vez, y recen para que esta plaga mortal se aleje de mí."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות י יח",
+    "שמות י יט",
+    "רש״י שמות י יט"
+   ],
+   "text": "Moisés reza, y el Dios de los judíos da vuelta el viento. Un viento muy fuerte del oeste, que levanta todas las langostas y las tira al Mar Rojo. No queda ni una sola langosta."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות י כ"
+   ],
+   "text": "Pero otra vez el corazón del Faraón se endurece. Y no deja ir al pueblo judío."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות י כא",
+    "רש״י שמות י כא",
+    "שמות י כב"
+   ],
+   "text": "Entonces el Dios de los judíos le dice a Moisés: Extendé tu mano hacia el cielo. Y llega una oscuridad sobre Egipto. Más oscura que la noche. Tres días."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות י כג",
+    "רש״י שמות י כב"
+   ],
+   "text": "Nadie ve a nadie. Nadie se levanta de su lugar, durante tres días. Y nuestros sabios dicen que hubo tres días más, en los que la oscuridad era tan pesada que el que estaba sentado no podía levantarse. Y en todas las casas del pueblo judío, luz."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות י כד",
+    "שמות י כה",
+    "שמות י כו",
+    "רש״י שמות י כו"
+   ],
+   "text": "El Faraón llama a Moisés: Vayan. Hasta los chicos pueden ir. Pero dejen las ovejas y las vacas. Y Moisés responde: Los animales vienen con nosotros. No va a quedar ni una pezuña. Todavía no sabemos qué vamos a necesitar para servir al Dios de los judíos."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות י כז",
+    "שמות י כח",
+    "שמות י כט",
+    "רש״י שמות י כט"
+   ],
+   "text": "Y el Faraón le dice a Moisés: ¡Alejate de mí! Y cuidado, no vuelvas a ver mi cara. El día que me veas, vas a morir. Y Moisés responde: Tenés razón. No voy a volver a ver tu cara."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Nueve plagas. Y queda solo una plaga más. La plaga de los primogénitos."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

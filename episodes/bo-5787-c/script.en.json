@@ -1,0 +1,160 @@
+{
+ "episode": "bo-5787-c",
+ "parasha": "בא",
+ "part": 3,
+ "shabbat": "2027-01-16",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Free at Last",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יב ל",
+    "שמות יב לא",
+    "רש״י שמות יב לא"
+   ],
+   "text": "In the middle of the night, Pharaoh, king of Egypt, goes from door to door in the city, shouting: Where is Moses? Where is Aaron?"
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "What happened that night? Let's go back a moment."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יב כט",
+    "רש״י שמות יב כט"
+   ],
+   "text": "At midnight, God Almighty strikes every firstborn in Egypt. From Pharaoh's firstborn, who sits on his throne, to the firstborn of the captive in prison. Pharaoh himself was also a firstborn, but he stayed alive. God Almighty left him alive, so that he would see God Almighty's power at the Red Sea."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יב ל",
+    "רש״י שמות יב ל"
+   ],
+   "text": "Pharaoh gets up in the middle of the night. He goes from house to house and wakes up his ministers. And a great cry rises from all of Egypt, because there is no house without someone dead."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יב לא",
+    "רש״י שמות יב לא"
+   ],
+   "text": "And he calls Moses and Aaron, in the middle of the night: Get up, leave my people. You and the children too. Go serve God Almighty, just like you asked."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יב לב",
+    "רש״י שמות יב לב"
+   ],
+   "text": "Take the sheep and the cattle too, like you said. And bless me as well. Pray for me that I won't die, because I'm a firstborn too."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יב לג",
+    "רש״י שמות יב לג"
+   ],
+   "text": "And all the Egyptians push the people to hurry and leave. They say: If you stay, we will all die."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות יב לד",
+    "רש״י שמות יב לד"
+   ],
+   "text": "There's no time. The people take the dough before it rises, wrap it in their clothes, and carry it on their shoulders. They had many animals, but they carried the matzah themselves. That's how much they loved the commandment."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות יב לה",
+    "שמות יב לו",
+    "רש״י שמות יב לו"
+   ],
+   "text": "They ask the Egyptians for silver, gold and clothing, like Moses told them. And the Egyptians give, even more than they asked."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יב לז",
+    "רש״י שמות יב לז"
+   ],
+   "text": "And the Jewish people set out. From Rameses to Sukkot. About six hundred thousand men on foot, not counting the children."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יב לח",
+    "רש״י שמות יב לח"
+   ],
+   "text": "And with them many people from other nations, who joined them. And sheep and cattle, so many animals."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יב לט",
+    "רש״י שמות יב לט"
+   ],
+   "text": "On the way they bake the dough, and it comes out matzah. Because there was no time for the dough to rise. And they didn't even prepare food for the journey. They simply trusted God Almighty, and followed Him into the desert."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות יב מ",
+    "שמות יב מא",
+    "רש״י שמות יב מא",
+    "רש״י שמות יב מ"
+   ],
+   "text": "Four hundred and thirty years after the promise to Abraham, on that very day, all of God Almighty's people leave Egypt. The moment the time came, God Almighty didn't delay them even for the blink of an eye."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות יב מב",
+    "רש״י שמות יב מב"
+   ],
+   "text": "This is a night God Almighty was waiting for. A night when He kept the promise He made to Abraham: On this night, I will redeem your children."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות יב נא"
+   ],
+   "text": "And on that very day, God Almighty takes the Jewish people out of the land of Egypt."
+  },
+  {
+   "id": 16,
+   "kind": "bridge",
+   "refs": [],
+   "text": "They are free! But the story isn't over yet. What will happen on the way? We'll see in the next story."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

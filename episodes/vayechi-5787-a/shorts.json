@@ -1,0 +1,24 @@
+{
+ "shorts": [
+  {
+   "id": "short1",
+   "beats": [
+    10,
+    11,
+    12
+   ],
+   "cx": {
+    "10": 1000,
+    "11": 960,
+    "12": 960
+   },
+   "zoom": 0.78,
+   "subY": 0.16,
+   "end": {
+    "he": "הסיפור המלא בערוץ",
+    "en": "Full story on the channel",
+    "es": "La historia completa en el canal"
+   }
+  }
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "episode": "vaera-5787-c",
+ "parasha": "וארא",
+ "part": 3,
+ "shabbat": "2027-01-09",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Fuego y granizo",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ט כג",
+    "שמות ט כד",
+    "רש״י שמות ט כד"
+   ],
+   "text": "Sobre Egipto cae un granizo pesado, con truenos. Y dentro del granizo, fuego. Fuego y hielo, juntos. No se apagan uno al otro. Hacen las paces entre ellos, para hacer lo que el Dios de los judíos quiere."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Pero antes del granizo, hubo tres plagas más. Volvamos atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ח טז",
+    "שמות ח יז",
+    "רש״י שמות ח יז"
+   ],
+   "text": "Otra vez Moisés va a ver al Faraón a la mañana: Dejá ir a mi pueblo. Si no, te mando una mezcla de toda clase de animales salvajes. Serpientes, escorpiones, fieras."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ח יח",
+    "רש״י שמות ח יח"
+   ],
+   "text": "Pero en la tierra de Gosén, donde vive el pueblo judío, no va a haber ni uno solo. El Dios de los judíos hace una diferencia entre los egipcios y Su pueblo."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ח כ"
+   ],
+   "text": "Y los animales llegan. Entran a la casa del Faraón, a las casas de sus ministros, y arruinan toda la tierra."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ח כד",
+    "שמות ח כה",
+    "שמות ח כו",
+    "רש״י שמות ח כו",
+    "שמות ח כז",
+    "רש״י שמות ח כז",
+    "שמות ח כא",
+    "שמות ח כב",
+    "שמות ח כג"
+   ],
+   "text": "El Faraón llama a Moisés y a Aarón: Vayan a ofrecerle sacrificios al Dios de los judíos, pero acá, dentro de Egipto. Moisés dice: Eso no va a funcionar. Tenemos que ir al desierto. Y el Faraón acepta: Bueno, al desierto, pero no muy lejos. Recen por mí. Moisés sale y reza con fuerza. Y los animales simplemente se van. No mueren, se van. No queda ni uno."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ח כח",
+    "רש״י שמות ח כח"
+   ],
+   "text": "¿Y el Faraón? Otra vez no cumple su palabra."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ט ג",
+    "שמות ט ו",
+    "שמות ט ז"
+   ],
+   "text": "La próxima plaga: una enfermedad terrible sobre los animales de Egipto, los caballos, los camellos, las vacas y las ovejas. Todos los animales del campo mueren. ¿Y los del pueblo judío? No muere ni uno. El Faraón manda a revisar, y ve que es verdad. Pero su corazón sigue duro."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ט ח",
+    "שמות ט ט",
+    "שמות ט י",
+    "שמות ט יא"
+   ],
+   "text": "Entonces Moisés y Aarón toman puñados de hollín del horno, y Moisés lo tira hacia el cielo, delante del Faraón. El hollín se esparce por todo Egipto y se convierte en llagas dolorosas en el cuerpo. Hasta los hechiceros sufren tanto que no pueden pararse frente a Moisés."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ט יג",
+    "שמות ט יח",
+    "שמות ט יט"
+   ],
+   "text": "Entonces Moisés le advierte al Faraón: Mañana a esta hora, va a caer un granizo pesado, como Egipto nunca vio. Metan adentro a la gente y a los animales del campo."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ט כ",
+    "שמות ט כא"
+   ],
+   "text": "Algunos egipcios tienen miedo, y meten adentro a sus siervos y a sus animales. Otros no se preocupan, y dejan todo afuera."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ט כב",
+    "שמות ט כג"
+   ],
+   "text": "Moisés levanta su vara hacia el cielo, y empieza el granizo."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ט כה",
+    "שמות ט כו"
+   ],
+   "text": "El granizo rompe los árboles, destruye los campos, y golpea todo lo que quedó afuera. Solo en la tierra de Gosén, donde vive el pueblo judío, no hay granizo en absoluto."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ט כז",
+    "שמות ט כח"
+   ],
+   "text": "Y el Faraón llama a Moisés y a Aarón y dice: Pequé. El Dios de los judíos es justo, y mi pueblo y yo somos malvados. Recen para que esto termine, y los voy a dejar ir."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ט כט",
+    "רש״י שמות ט כט",
+    "שמות ט לג",
+    "רש״י שמות ט לג"
+   ],
+   "text": "Moisés sale de la ciudad, extiende las manos al cielo y reza. Y todo se detiene. Los truenos, el granizo, la lluvia. Ni siquiera las piedras que ya estaban en el aire llegan al suelo."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ט לד",
+    "שמות ט לה"
+   ],
+   "text": "¿Y el Faraón? Apenas vuelve la calma, endurece otra vez su corazón y no deja ir al pueblo judío. Tal como el Dios de los judíos le dijo a Moisés."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Ya cayeron siete plagas sobre Egipto. Y el Faraón todavía no se rinde. ¿Qué va a pasar ahora? Lo vamos a ver en la próxima historia."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

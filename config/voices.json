@@ -1,0 +1,26 @@
+{
+ "he": {
+  "engine": "bluev3",
+  "voice": "michael",
+  "label": "ד"
+ },
+ "en": {
+  "engine": "kokoro",
+  "voice": "am_echo",
+  "note": "chosen 16.12.2026: אנגלית-4 (E6)",
+  "credit": "Narration voice: Kokoro-82M (Apache-2.0)."
+ },
+ "es": {
+  "engine": "kokoro",
+  "voice": "em_alex",
+  "note": "chosen 16.12.2026: ספרדית-3 (E6). owner wants Latin-American Spanish: write LatAm vocabulary (ustedes).",
+  "credit": "Narration voice: Kokoro-82M (Apache-2.0)."
+ },
+ "note": "נבחר על ידי בעל הערוץ 16.12.2026: קול ד׳ (BlueV3 michael) לשלוש השפות.",
+ "backlisten_max_cer": {
+  "he": 0.08,
+  "en": 0.06,
+  "es": 0.06
+ },
+ "credit": "Narration voice: BlueTTS (MIT), speaker from LibriTTS-R (CC BY 4.0)."
+}

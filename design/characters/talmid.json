@@ -1,0 +1,13 @@
+{
+ "name": "התלמיד (דמות המספר, כמו בחנוכה)",
+ "kind": "modern",
+ "faceless": false,
+ "head": "kippah",
+ "headColor": "#27395F",
+ "cloth": "#B3CAE0",
+ "skin": "#F6DEC6",
+ "seed": 31,
+ "id": "talmid",
+ "status": "pending-approval",
+ "detail": 2
+}

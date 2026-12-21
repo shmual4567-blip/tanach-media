@@ -1,0 +1,18 @@
+{
+ "_doc": "אישורי בעל הערוץ, כל אישור קשור ל-build מדויק (מזהה הקובץ ב-release). build חדש = צריך אישור חדש. רק Claude מעדכן לפי הודעה מפורשת של הבעלים.",
+ "vayechi-5787-a": {
+  "approved": "2026-12-20 owner: 'מאשר' (English main audio; video + short1.en)",
+  "video": 903248582,
+  "short1.en": 903249681
+ },
+ "vayechi-5787-c": {
+  "approved": "2026-12-20 owner: 'מאשר' (English main audio; video + short1.en)",
+  "video": 902250996,
+  "short1.en": 902233437
+ },
+ "vayechi-5787-b": {
+  "approved": "2026-12-20 owner: 'מאשר' (English main audio; video + short1.en)",
+  "video": 902246119,
+  "short1.en": 902236351
+ }
+}

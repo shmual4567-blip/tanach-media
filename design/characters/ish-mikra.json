@@ -1,0 +1,17 @@
+{
+ "name": "איש מתקופת המקרא (דמות כללית, עם פנים)",
+ "kind": "robe",
+ "faceless": false,
+ "head": "cloth",
+ "headColor": "#A7B38A",
+ "band": "#8A5A3B",
+ "cloth": "#B3CAE0",
+ "cloth2": "#93AECB",
+ "belt": "#8A5A3B",
+ "beard": "#7A5A40",
+ "skin": "#F6DEC6",
+ "seed": 61,
+ "id": "ish-mikra",
+ "status": "pending-approval",
+ "detail": 2
+}

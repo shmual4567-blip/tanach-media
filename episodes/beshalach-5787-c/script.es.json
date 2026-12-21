@@ -1,0 +1,158 @@
+{
+ "episode": "beshalach-5787-c",
+ "parasha": "בשלח",
+ "part": 3,
+ "shabbat": "2027-01-23",
+ "style": "story-v5-spoken",
+ "status": "draft-for-owner-approval",
+ "title": "Las manos de Moisés",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יז א"
+   ],
+   "text": "El pueblo judío sigue por el desierto, y llega a un lugar que se llama Refidim. Se detienen ahí. Pero en Refidim no hay agua. Ni una gota."
+  },
+  {
+   "id": 2,
+   "kind": "source",
+   "refs": [
+    "שמות יז ב",
+    "רש\"י שמות יז ב"
+   ],
+   "text": "El pueblo viene a Moisés con quejas: ¡Danos agua! Y Moisés les dice: ¿Por qué se pelean conmigo? ¿Por qué ponen a prueba al Dios de los judíos, a ver si les puede dar agua en el desierto?"
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יז ג"
+   ],
+   "text": "Pero el pueblo tiene sed, y sigue quejándose: ¿Para qué nos sacaste de Egipto? ¿Para que muramos acá de sed? ¿Nosotros, los chicos, y los animales?"
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יז ד",
+    "רש\"י שמות יז ד"
+   ],
+   "text": "Moisés le grita al Dios de los judíos: ¿Qué hago con este pueblo? ¡Un poco más, y me van a tirar piedras!"
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יז ה",
+    "רש\"י שמות יז ה"
+   ],
+   "text": "Y el Dios de los judíos le dice: Pasá delante del pueblo, y fijate si de verdad te tiran piedras. Llevá contigo a algunos de los ancianos, y llevá tu vara. La misma vara que golpeó el Nilo en Egipto. Hasta hoy solo la vieron traer plagas. Ahora van a ver que también puede traer cosas buenas."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יז ו",
+    "רש\"י שמות יז ה"
+   ],
+   "text": "El Dios de los judíos dice: Yo voy a estar ahí delante de vos, sobre la roca en Horeb. Golpeá la roca, y va a salir agua. Moisés golpea la roca, delante de los ancianos, y el agua sale con fuerza. Y los ancianos ven: esto no es un manantial viejo. Esta agua salió de la roca por medio de Moisés, delante de sus ojos."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יז ז"
+   ],
+   "text": "Y a ese lugar lo llamaron Masá y Meribá. Porque ahí el pueblo discutió, y ahí pusieron a prueba al Dios de los judíos, y preguntaron: ¿Está el Dios de los judíos con nosotros, o no?"
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "רש\"י שמות יז ח"
+   ],
+   "text": "Es como un padre que subió a su hijo a los hombros, y salió de viaje. Cada vez que el hijo ve algo, dice: Papá, traeme eso. Y el padre se lo da. Una vez, y otra, y otra. Y después se encuentran con alguien en el camino, y el hijo le pregunta: ¿Viste a mi papá?"
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "רש\"י שמות יז ח"
+   ],
+   "text": "El padre le dice: ¿No sabés dónde estoy? Y lo baja de los hombros. Y viene un perro, y lo muerde."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יז ח",
+    "רש\"י שמות יז ח"
+   ],
+   "text": "Y así mismo, justo después de que preguntaron si el Dios de los judíos está con ellos, llega Amalek, y ataca al pueblo judío en Refidim."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יז ט",
+    "שמות יז י"
+   ],
+   "text": "Moisés le dice a Josué: Elegí hombres, y salí a pelear contra Amalek. Mañana yo voy a estar parado sobre la colina, con la vara del Dios de los judíos en la mano. Josué sale a la batalla. Y Moisés, Aarón y Jur suben a la cima de la colina."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יז יא",
+    "רש\"י שמות יז יב"
+   ],
+   "text": "Moisés levanta las manos al cielo, y reza. Y así funciona: mientras las manos de Moisés están arriba, el pueblo judío gana. Y cuando las baja, gana Amalek."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות יז יב",
+    "רש\"י שמות יז יב"
+   ],
+   "text": "Pero las manos de Moisés se cansan. Aarón y Jur traen una piedra, y Moisés se sienta en ella. No en un almohadón, ni en algo cómodo. Porque Moisés dice: Mi pueblo ahora está en problemas, así que yo también voy a estar en problemas con ellos."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות יז יב"
+   ],
+   "text": "Aarón de un lado, y Jur del otro, le sostienen las manos. Y las manos de Moisés quedan arriba, rezando, hasta que se pone el sol."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות יז יג"
+   ],
+   "text": "Y Josué debilita a Amalek y a su pueblo, con la espada."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות יז יד",
+    "רש\"י שמות יז יד",
+    "שמות יז טו",
+    "רש\"י שמות יז טו"
+   ],
+   "text": "Y el Dios de los judíos le dice a Moisés: Escribí esto en un libro, para que no se olvide, y decíselo también a Josué: Voy a borrar el recuerdo de Amalek del mundo. Y Moisés construye un altar, y lo llama: El Dios de los judíos es mi bandera. Porque acá el Dios de los judíos nos hizo un gran milagro."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

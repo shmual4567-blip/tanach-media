@@ -1,0 +1,97 @@
+{
+ "episode": "bo-5787-a",
+ "part": 1,
+ "status": "see publish/approvals.json",
+ "default_language": "en",
+ "category": "Education",
+ "made_for_kids": false,
+ "synthetic_content_disclosure": true,
+ "schedule": {
+  "timezone": "America/Argentina/Buenos_Aires",
+  "publish_at": "2027-01-10T12:00",
+  "note": "שבוע פרשת בא (שבת 16.1.2027): ראשון 10.1, שלישי 12.1, חמישי 14.1."
+ },
+ "audio_tracks": {
+  "en": "main audio of the uploaded video",
+  "he": "owner adds as audio track in YouTube Studio (API cannot)",
+  "es": "owner adds as audio track in YouTube Studio (API cannot)"
+ },
+ "title": {
+  "he": "שלושה ימים של חושך | בא, חלק א׳",
+  "en": "Three Days of Darkness | Bo, Part 1",
+  "es": "Tres días de oscuridad | Bo, parte 1"
+ },
+ "description": {
+  "he": "ארבה שמכסה את כל מצרים, ואחריו חושך כל כך כבד, שאי אפשר לזוז. אבל בבתים של עם ישראל, יש אור.\n\nמקורות: שמות י, א – כט, ופירוש רש״י.\n\nנוסח המקרא ופירוש רש״י: ויקיטקסט, CC BY-SA 4.0. קריינות: BlueTTS (MIT, קול מ-LibriTTS-R, CC BY 4.0) ו-Kokoro-82M (Apache-2.0).\nהסרטון הופק בעזרת בינה מלאכותית (ציור, קריינות ותרגום), ונבדק מול המקורות.",
+  "en": "Locusts that cover all of Egypt, and then a darkness so heavy no one can move. But in the homes of the Jewish people, there is light.\n\nSources: Exodus 10:1 – 29, with Rashi.\n\nTorah text and Rashi: Hebrew Wikisource, CC BY-SA 4.0. Narration: BlueTTS (MIT, voice from LibriTTS-R, CC BY 4.0) and Kokoro-82M (Apache-2.0).\nMade with the help of AI (drawing, narration and translation) and checked against the sources.",
+  "es": "Langostas que cubren todo Egipto, y después una oscuridad tan pesada que nadie puede moverse. Pero en las casas del pueblo judío, hay luz.\n\nFuentes: Éxodo 10:1 – 29, con Rashi.\n\nTexto de la Torá y Rashi: Wikisource en hebreo, CC BY-SA 4.0. Narración: BlueTTS (MIT, voz de LibriTTS-R, CC BY 4.0) y Kokoro-82M (Apache-2.0).\nHecho con ayuda de inteligencia artificial (dibujo, narración y traducción) y verificado con las fuentes."
+ },
+ "tags": {
+  "he": [
+   "פרשת השבוע",
+   "בא",
+   "סיפורי תורה",
+   "משה רבינו",
+   "ארבה",
+   "חושך",
+   "עשר המכות"
+  ],
+  "en": [
+   "Torah stories",
+   "Bible stories",
+   "Exodus",
+   "Bo",
+   "Ten Plagues",
+   "locusts",
+   "darkness"
+  ],
+  "es": [
+   "historias de la Biblia",
+   "Éxodo",
+   "Torá",
+   "Bo",
+   "diez plagas",
+   "langostas",
+   "oscuridad"
+  ]
+ },
+ "thumbnail": "thumbs/thumb.en-es.png",
+ "thumb": {
+  "beat": 14,
+  "p": 0.6,
+  "scale": 1.2,
+  "dx": -1050,
+  "dy": -80,
+  "en": [
+   "Three Days",
+   "of Darkness"
+  ],
+  "es": [
+   "Tres días",
+   "de oscuridad"
+  ],
+  "badge": "Bo · Part 1 · Parte 1"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "beats": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "title": {
+    "he": "ארבה מכסה את מצרים",
+    "en": "Locusts Cover Egypt",
+    "es": "Langostas cubren Egipto"
+   },
+   "publish_at": "2027-01-10T18:00",
+   "langs": [
+    "he",
+    "en",
+    "es"
+   ]
+  }
+ ]
+}

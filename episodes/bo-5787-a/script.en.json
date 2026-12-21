@@ -1,0 +1,178 @@
+{
+ "episode": "bo-5787-a",
+ "parasha": "בא",
+ "part": 1,
+ "shabbat": "2027-01-16",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Three Days of Darkness",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות י כב",
+    "רש״י שמות י כב",
+    "שמות י כג",
+    "רש״י שמות י כא"
+   ],
+   "text": "Darkness. Not the darkness of night. Darkness so heavy that you can't see your own brother standing next to you, and no one gets up from his place. And it lasts three days. But in the homes of the Jewish people, there is light."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "How did Egypt get to this point? Let's go back a little."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות י א",
+    "שמות י ב"
+   ],
+   "text": "God Almighty tells Moses: Go to Pharaoh. I have hardened his heart, to show my signs. And so that you will tell your children and your grandchildren what I did in Egypt."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות י ג",
+    "רש״י שמות י ג",
+    "שמות י ד",
+    "שמות י ה"
+   ],
+   "text": "Moses and Aaron come to Pharaoh: How long will you refuse to bow your head before God Almighty? Let the people go. If not, tomorrow locusts will come. So many that no one will see the ground. And they will eat everything that was left after the hail."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות י ו"
+   ],
+   "text": "The locusts will fill your houses and the houses of all the Egyptians. And Moses turns around and walks out."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות י ז",
+    "רש״י שמות י ז"
+   ],
+   "text": "And Pharaoh's ministers can't take it anymore. They tell him: How long will this man cause us trouble? Let them go! Don't you understand yet that Egypt is being destroyed?"
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות י ח",
+    "שמות י ט",
+    "שמות י י",
+    "שמות י יא",
+    "רש״י שמות י יא"
+   ],
+   "text": "Pharaoh calls Moses and Aaron back: Who exactly is going? Moses answers: Everyone. Young and old, sons and daughters, sheep and cattle. Pharaoh says: No. Only the men will go. And they are driven out."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות י יב",
+    "שמות י יג",
+    "רש״י שמות י יג"
+   ],
+   "text": "Moses stretches his staff over Egypt, and God Almighty brings a wind from the east. All day and all night. And in the morning, the wind brings the locusts."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות י יד",
+    "שמות י טו"
+   ],
+   "text": "The locusts cover all of Egypt. The land goes dark with so many locusts. They eat every plant and every fruit left after the hail. Nothing green is left in all of Egypt."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות י טז",
+    "שמות י יז"
+   ],
+   "text": "Pharaoh rushes to call Moses and Aaron: I have sinned against God Almighty and against you. Forgive me just this once, and pray that this deadly plague goes away from me."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות י יח",
+    "שמות י יט",
+    "רש״י שמות י יט"
+   ],
+   "text": "Moses prays, and God Almighty turns the wind around. A very strong wind from the west, that picks up all the locusts and throws them into the Red Sea. Not a single locust is left."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות י כ"
+   ],
+   "text": "But once again Pharaoh's heart grows hard. And he doesn't let the Jewish people go."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות י כא",
+    "רש״י שמות י כא",
+    "שמות י כב"
+   ],
+   "text": "Then God Almighty tells Moses: Stretch your hand toward the sky. And darkness comes over Egypt. Darker than night. Three days."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות י כג",
+    "רש״י שמות י כב"
+   ],
+   "text": "No one sees anyone. No one gets up from his place, for three days. And our Sages say there were three more days, when the darkness was so heavy that whoever was sitting couldn't stand up. And in all the homes of the Jewish people, light."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות י כד",
+    "שמות י כה",
+    "שמות י כו",
+    "רש״י שמות י כו"
+   ],
+   "text": "Pharaoh calls Moses: Go. Even the children can go. But leave the sheep and the cattle. And Moses answers: The animals are coming with us. Not even one hoof will stay behind. We don't know yet what we'll need to serve God Almighty."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות י כז",
+    "שמות י כח",
+    "שמות י כט",
+    "רש״י שמות י כט"
+   ],
+   "text": "And Pharaoh says to Moses: Get away from me! And be careful, don't see my face again. The day you see me, you will die. And Moses answers: You are right. I will not see your face again."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Nine plagues. And only one more plague is left. The plague of the firstborn."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

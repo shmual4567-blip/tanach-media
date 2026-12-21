@@ -1,0 +1,184 @@
+{
+ "episode": "shemot-5787-a",
+ "parasha": "שמות",
+ "part": 1,
+ "shabbat": "2027-01-02",
+ "title": "Why Did Pharaoh Throw Even Egyptian Babies into the Nile?",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ב ג",
+    "שמות ב ד"
+   ],
+   "text": "On the riverbank, among the reeds, there's a small basket. And inside the basket lies a baby. From far away, his sister is watching: what will happen to him?"
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "How did a tiny baby end up alone at the river? Let's go back a little."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות א א",
+    "שמות א ו",
+    "שמות א ז",
+    "רש״י שמות א ז"
+   ],
+   "text": "Jacob went down to Egypt with the whole family, seventy people. Years passed. Joseph died, all his brothers died, that whole generation. But the family just kept growing. Mothers gave birth to six babies at once, and Egypt filled up with the Jewish people."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות א ח",
+    "רש״י שמות א ח",
+    "שמות א ט",
+    "שמות א י"
+   ],
+   "text": "Then a new king rises in Egypt. And he acts as if he doesn't know who Joseph is. He tells his people: look how many they are. Let's figure out what to do with them before there are even more. If a war comes, they might join our enemies."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות א יא",
+    "שמות א יג",
+    "רש״י שמות א יג",
+    "שמות א יד",
+    "רש״י שמות א יא"
+   ],
+   "text": "So the Egyptians put officers over them and force them to work. They build storage cities for Pharaoh, Pithom and Rameses. Mud, bricks, and work in the fields. Hard work that breaks the body."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות א יב",
+    "רש״י שמות א יב"
+   ],
+   "text": "But the more the Egyptians make them suffer, the more they grow. The Egyptians say: they must not grow. And God Almighty says: they will grow. The Egyptians can't stand them anymore. They're like thorns in their eyes."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות א טו",
+    "רש״י שמות א טו",
+    "שמות א טז",
+    "רש״י שמות א טז"
+   ],
+   "text": "So Pharaoh calls the two Hebrew midwives, Shiphrah and Puah. They are really Jochebed and Miriam. And he tells them: if a boy is born, kill him. If it's a girl, let her live. Why only the boys? Because Pharaoh's stargazers told him: a boy is about to be born who will save the Jewish people, take them out of Egypt and set them free."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות א יז",
+    "רש״י שמות א יז",
+    "שמות א יח",
+    "שמות א יט",
+    "שמות א כ",
+    "שמות א כא",
+    "רש״י שמות א כא"
+   ],
+   "text": "But the midwives fear God Almighty, and they don't do what Pharaoh said. Just the opposite, they even bring the babies water and food. Pharaoh calls them: why are you letting them live? And they answer: Hebrew women aren't like Egyptian women. By the time we arrive, they've already given birth. And God Almighty is good to them: from their families come priests, Levites and kings."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות א כב",
+    "רש״י שמות א כב"
+   ],
+   "text": "Then Pharaoh does something terrible. One day, his stargazers come and tell him: today the boy who will take the Jewish people out of Egypt was born. But there's a problem: we don't know if he was born to the Egyptians or to the Hebrews. We only see that in the end, something bad will happen to him through water. So Pharaoh orders: every boy born today, throw him into the Nile. Even the Egyptian babies! Pharaoh is ready to kill even the children of his own people, just so this one child won't grow up."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ב א",
+    "רש״י שמות ב א"
+   ],
+   "text": "At that time, a man from the tribe of Levi had separated from his wife because of Pharaoh's decree. But he goes back to her and marries her again."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ב ב",
+    "רש״י שמות ב ב"
+   ],
+   "text": "And a son is born to them. And guess what: this is exactly the day the stargazers were talking about. This baby is Moses. The same Moses who will one day take the Jewish people out of Egypt. The moment he's born, the whole house fills with light. His mother hides him for three months."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ב ג",
+    "רש״י שמות ב ג"
+   ],
+   "text": "But the Egyptians counted the days, and they're looking for him. She can't hide him anymore. So she takes a small basket of reeds, coats it with tar on the outside and clay on the inside, so the baby won't smell the tar. She puts the child inside, and sets it among the reeds, on the riverbank."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ב ה",
+    "רש״י שמות ב ה"
+   ],
+   "text": "Then Pharaoh's daughter comes down to the river to bathe. Yes, the daughter of the very same Pharaoh who wants to kill all the babies. She sees the basket among the reeds and reaches out her hand. And her arm, by a miracle, stretches and stretches until it reaches the basket."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ב ו"
+   ],
+   "text": "She opens the basket and sees a little boy crying. Her heart fills with pity. She says: this is one of the Hebrew children."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ב ז",
+    "רש״י שמות ב ז",
+    "שמות ב ח",
+    "רש״י שמות ב ח",
+    "שמות ב ט"
+   ],
+   "text": "The baby won't nurse from any Egyptian nurse. Then his sister steps forward: shall I bring you a nurse from the Hebrew women? Pharaoh's daughter says: go. She runs quickly and brings the baby's own mother. And Pharaoh's daughter tells her: take the child, nurse him for me, and I'll pay you."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ב י"
+   ],
+   "text": "The boy grows, and his mother brings him to Pharaoh's daughter. He becomes like a son to her. She names him Moses, because she drew him out of the water."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [
+    "שמות ב י",
+    "רש״י שמות א כב"
+   ],
+   "text": "Now think about it. Pharaoh killed so many babies, even Egyptian ones, just so this child wouldn't grow up. And who saves him from the water? Pharaoh's own daughter! And she raises him right inside Pharaoh's palace, right under his nose. And this child, Moses, will grow up and take the Jewish people out of Egypt."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "script.he.json"
+}

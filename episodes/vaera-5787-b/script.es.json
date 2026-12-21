@@ -1,0 +1,168 @@
+{
+ "episode": "vaera-5787-b",
+ "parasha": "וארא",
+ "part": 2,
+ "shabbat": "2027-01-09",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "El Nilo se convierte en sangre",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ז כ",
+    "שמות ז כא"
+   ],
+   "text": "Aarón golpea con su vara las aguas del Nilo, y todo el río se convierte en sangre. Los peces mueren, y el olor es terrible."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "El Nilo es el corazón de Egipto. De ahí toman agua, con él riegan los campos. ¿Cómo pasó esto? Volvamos a la mañana."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ז יד",
+    "שמות ז טו",
+    "רש״י שמות ז טו"
+   ],
+   "text": "El Dios de los judíos le dice a Moisés: El corazón del Faraón está duro. Andá a verlo a la mañana, cuando sale al Nilo. El Faraón les dice a todos que es un dios, que no necesita las cosas de la gente común. Por eso se levanta temprano y sale solo al Nilo."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ז טז",
+    "שמות ז יז"
+   ],
+   "text": "Moisés lo espera a la orilla del río, con la vara en la mano, y le dice: El Dios de los judíos me mandó. Dejá ir a mi pueblo. Si no, las aguas del Nilo se van a convertir en sangre."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ז יט",
+    "רש״י שמות ז יט"
+   ],
+   "text": "Pero Moisés no golpea el agua él mismo. El Dios de los judíos le dice: que lo haga Aarón. ¿Por qué? Porque cuando Moisés era bebé, el Nilo lo cuidó, en la canasta. Moisés no golpea a quien una vez lo ayudó."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ז יט",
+    "רש״י שמות ז יט",
+    "שמות ז כא"
+   ],
+   "text": "Y hay sangre por todas partes. En los ríos, en los canales, en los estanques, y hasta en el agua de las vasijas dentro de las casas. En todo Egipto."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ז כב",
+    "שמות ז כג",
+    "שמות ז כד"
+   ],
+   "text": "Los hechiceros del Faraón hacen algo parecido con sus conjuros, y el Faraón simplemente se da vuelta y se va a su casa. ¿Y los egipcios? Cavan pozos junto al río, para encontrar un poco de agua para tomar."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ז כו",
+    "שמות ז כז",
+    "שמות ז כח",
+    "שמות ז כה"
+   ],
+   "text": "Pasa una semana, y Moisés vuelve a ver al Faraón: Dejá ir a mi pueblo. Si no, las ranas van a llenar toda la tierra. Tu casa, tu dormitorio, tu cama, y hasta los hornos y la masa."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ח ב",
+    "רש״י שמות ח ב"
+   ],
+   "text": "Aarón extiende la mano sobre el agua, y las ranas suben y cubren todo Egipto. Hay un midrash que dice que al principio salió una sola rana, y cada vez que los egipcios la golpeaban, salían de ella más y más ranas."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ח ד",
+    "שמות ח ה",
+    "שמות ח ו",
+    "רש״י שמות ח ו"
+   ],
+   "text": "Esta vez el Faraón cede. Llama a Moisés y a Aarón: Récenle al Dios de los judíos que se lleve las ranas, y voy a dejar ir al pueblo. Moisés pregunta: ¿Cuándo querés que desaparezcan? El Faraón dice: Mañana. Y Moisés responde: Está bien. Para que sepas que no hay nadie como el Dios de los judíos."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ח ט",
+    "שמות ח י",
+    "רש״י שמות ח י",
+    "שמות ח ז"
+   ],
+   "text": "Y al día siguiente, las ranas mueren. En las casas, en los patios y en los campos. Solo en el Nilo se quedan. Los egipcios las juntan en montones, y toda la tierra apesta."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ח יא",
+    "רש״י שמות ח יא"
+   ],
+   "text": "Pero apenas el Faraón ve que tiene un respiro, vuelve a endurecer su corazón. Y no deja ir a nadie."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ח יב",
+    "רש״י שמות ח יב",
+    "שמות ח יג"
+   ],
+   "text": "Entonces llega la tercera plaga. Otra vez golpea Aarón, y no Moisés. Esta vez golpea el polvo. Porque el polvo una vez ayudó a Moisés, cuando mató al egipcio y lo escondió en la arena."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ח יג"
+   ],
+   "text": "Y todo el polvo de Egipto se convierte en piojos. Sobre la gente, sobre los animales, por todas partes."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ח יד",
+    "רש״י שמות ח יד",
+    "שמות ח טו",
+    "רש״י שמות ח טו"
+   ],
+   "text": "Los hechiceros intentan hacer lo mismo, y no pueden. Se paran ante el Faraón y le dicen: Esto no es magia. Esto viene del Dios de los judíos. Pero el Faraón no los escucha."
+  },
+  {
+   "id": 16,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Tres plagas, y el Faraón todavía no los deja ir. Pero las plagas recién empiezan."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

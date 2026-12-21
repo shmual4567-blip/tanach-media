@@ -1,0 +1,165 @@
+{
+ "episode": "vaera-5787-a",
+ "parasha": "וארא",
+ "part": 1,
+ "shabbat": "2027-01-09",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "The Staff That Swallowed Them All",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ז י",
+    "רש״י שמות ז י"
+   ],
+   "text": "Two old brothers stand before Pharaoh, king of Egypt. Aaron throws his staff on the floor, and suddenly the staff moves. It has become a snake."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "How did we get to this moment? Let's go back a little."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ו ב",
+    "רש״י שמות ו ב",
+    "שמות ו ו",
+    "שמות ו ז",
+    "שמות ו ח",
+    "שמות ו ה"
+   ],
+   "text": "God Almighty speaks to Moses and says: I keep my promises. I promised Abraham, Isaac and Jacob, and I do not forget. I will take you out of the hard labor, I will save you, you will be my people, and I will bring you to the land I promised."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ו ט",
+    "רש״י שמות ו ט"
+   ],
+   "text": "Moses runs to tell the people. But they don't listen. Not because they don't want to. The work is so hard that they can't even take a deep breath. They have no strength to hear words of comfort."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ו י",
+    "שמות ו יא",
+    "שמות ו יב",
+    "רש״י שמות ו יב"
+   ],
+   "text": "And God Almighty tells Moses: Go to Pharaoh, and tell him to let the Jewish people go. Moses answers: If my own people won't listen to me, why would Pharaoh? And besides, speaking is hard for me."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ו יג",
+    "רש״י שמות ו יג"
+   ],
+   "text": "So God Almighty adds Aaron, his brother, to be his mouth. And God Almighty asks them both: lead the people gently, and be patient with them."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ו כ",
+    "שמות ו טז",
+    "שמות ו יח"
+   ],
+   "text": "These two brothers, Moses and Aaron, are the sons of Amram and Yocheved, from the tribe of Levi."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ז א",
+    "רש״י שמות ז א",
+    "שמות ז ב"
+   ],
+   "text": "God Almighty tells Moses: Before Pharaoh, you will be like a judge. You will say everything I command, and Aaron will speak to Pharaoh for you."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ז ג",
+    "שמות ז ד",
+    "שמות ז ה"
+   ],
+   "text": "But know this: Pharaoh will not listen. I will do great signs and wonders in Egypt. And in the end, when I take my people out, all of Egypt will know that I am God Almighty."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ז ו",
+    "שמות ז ז"
+   ],
+   "text": "Moses is eighty, Aaron is eighty-three. And they do exactly what God Almighty said."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ז ח",
+    "שמות ז ט",
+    "רש״י שמות ז ט"
+   ],
+   "text": "God Almighty prepares them: Pharaoh will say, show me a sign that someone sent you. Then Aaron will throw down his staff."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ז י"
+   ],
+   "text": "And that's exactly what happens. In front of Pharaoh and all his ministers, Aaron's staff becomes a snake."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ז יא",
+    "רש״י שמות ז יא"
+   ],
+   "text": "But Pharaoh calls his wise men and his sorcerers. They whisper their spells, and do the very same thing."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ז יב",
+    "רש״י שמות ז יב"
+   ],
+   "text": "Each of them throws down his staff, and all the staffs become snakes. Then Aaron's snake turns back into a staff. And Aaron's staff swallows all of their staffs."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ז יג"
+   ],
+   "text": "And still, Pharaoh's heart stays hard, and he doesn't listen. Just as God Almighty said."
+  },
+  {
+   "id": 16,
+   "kind": "bridge",
+   "refs": [],
+   "text": "So Pharaoh doesn't listen. But this is only the beginning. Next time, Moses will be waiting for him by the Nile."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

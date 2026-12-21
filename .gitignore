@@ -1,0 +1,8 @@
+*.mp4
+*.wav
+*.mp3
+*.m4a
+node_modules/
+frames/
+out/
+__pycache__/

@@ -1,0 +1,190 @@
+{
+ "episode": "shemot-5787-b",
+ "parasha": "שמות",
+ "part": 2,
+ "shabbat": "2027-01-02",
+ "title": "La zarza ardiente",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ג א",
+    "שמות ג ב",
+    "שמות ג ג"
+   ],
+   "text": "Moisés camina con el rebaño en el desierto. De repente ve algo extraño: un arbusto ardiendo en fuego. El fuego arde y arde, pero el arbusto no se consume. Moisés dice: me tengo que acercar a ver esto."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Pero ¿qué hace Moisés, que creció en la casa del Faraón, acá en el desierto con un rebaño? Volvamos atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ב יא",
+    "רש״י שמות ב יא"
+   ],
+   "text": "Moisés crece, y el Faraón lo pone a cargo de su casa. Pero Moisés sale a ver a sus hermanos, y ve lo difícil que es para ellos. No mira desde afuera. Pone en ellos sus ojos y su corazón, y sufre con ellos."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ב יא",
+    "שמות ב יב"
+   ],
+   "text": "Entonces ve a un capataz egipcio golpeando a un hombre hebreo. Moisés mira para un lado y para el otro, ve que no hay nadie, y golpea al egipcio. El egipcio muere, y Moisés lo entierra en la arena."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ב יג",
+    "שמות ב יד"
+   ],
+   "text": "Al día siguiente sale otra vez, y ve a dos hebreos peleando. Uno levanta la mano contra el otro. Moisés le dice: ¿por qué levantas la mano contra tu compañero? Y el hombre responde: ¿quién te puso de juez sobre nosotros? ¿Quieres matarme a mí también, como mataste al egipcio? Moisés se asusta: el secreto ya se sabe."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ב טו",
+    "רש״י שמות ב טו"
+   ],
+   "text": "Y lo delatan ante el Faraón. El Faraón quiere matar a Moisés, pero la espada no le hace daño. Moisés huye lejos, a la tierra de Madián. Y allí se sienta junto a un pozo."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ב טז",
+    "רש״י שמות ב טז",
+    "שמות ב יז",
+    "רש״י שמות ב יז"
+   ],
+   "text": "El sacerdote de Madián tiene siete hijas. Su padre dejó la idolatría, y por eso todos se alejaron de él. Las hijas vienen al pozo, llenan los bebederos para dar de beber al rebaño. Y vienen pastores y las echan. Moisés se levanta, las salva, y él mismo da de beber a su rebaño."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ב יח",
+    "שמות ב יט",
+    "שמות ב כ",
+    "שמות ב כא"
+   ],
+   "text": "Las hijas vuelven temprano a casa. Su padre pregunta: ¿por qué volvieron tan rápido hoy? Y ellas cuentan: un hombre egipcio nos salvó de los pastores, y hasta sacó agua para nosotras. Y el padre dice: ¿dónde está? ¿Por qué lo dejaron? Llámenlo a comer con nosotros. Moisés se queda a vivir allí, y se casa con Séfora, una de las hijas."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ב כג",
+    "שמות ב כד",
+    "שמות ב כה",
+    "רש״י שמות ב כה"
+   ],
+   "text": "Pasan muchos años. En Egipto, el pueblo judío gime por el trabajo duro, y clama. Y su clamor sube hasta el Dios de los judíos. El Dios de los judíos recuerda su promesa a Abraham, a Isaac y a Jacob. Y no aparta de ellos la mirada."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ג א",
+    "רש״י שמות ג א"
+   ],
+   "text": "Mientras tanto, Moisés pastorea el rebaño de Jetró, su suegro. Lleva el rebaño lejos, al desierto, para que no coman en los campos de otros. Y así llega al monte Horeb."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ג ב",
+    "רש״י שמות ג ב",
+    "שמות ג ד",
+    "שמות ג ה"
+   ],
+   "text": "Y ahora estamos otra vez frente al arbusto ardiente. El Dios de los judíos eligió justo este arbusto, y no otro árbol, para decir: estoy con ellos en su dolor. Moisés se acerca, y el Dios de los judíos lo llama desde el arbusto: Moisés, Moisés. Y Moisés responde: aquí estoy. Y el Dios de los judíos dice: no te acerques. Quítate los zapatos, porque el lugar donde estás es tierra santa."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ג ו",
+    "שמות ג ז",
+    "שמות ג ח",
+    "שמות ג י"
+   ],
+   "text": "El Dios de los judíos dice: Yo soy el Dios de tu padre, de Abraham, Isaac y Jacob. Moisés se tapa la cara, porque tiene miedo de mirar. Y el Dios de los judíos le dice: vi el sufrimiento de mi pueblo en Egipto. Oí su clamor. Bajo a salvarlos, y a llevarlos a una tierra buena, una tierra que mana leche y miel. Y ahora ve. Te envío al Faraón, para sacar al pueblo judío de Egipto."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ג יא",
+    "רש״י שמות ג יא",
+    "שמות ג יב"
+   ],
+   "text": "Moisés dice: ¿quién soy yo para ir a hablar con reyes? Y el Dios de los judíos responde: Yo estaré contigo. Y esta es la señal: cuando saques al pueblo de Egipto, me servirán aquí, en este monte."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ד א",
+    "שמות ד ב",
+    "שמות ד ג",
+    "שמות ד ד"
+   ],
+   "text": "Moisés dice: pero no me van a creer. El Dios de los judíos pregunta: ¿qué tienes en la mano? Un bastón. Tíralo al suelo. Moisés lo tira, ¡y el bastón se convierte en serpiente! Moisés huye de ella. Y el Dios de los judíos dice: agárrala de la cola. Moisés la agarra, y la serpiente vuelve a ser un bastón en su mano."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ד ו",
+    "שמות ד ז",
+    "שמות ד ט"
+   ],
+   "text": "Y otra señal: mete la mano dentro de tu ropa. Moisés la mete, la saca, y la mano está blanca como la nieve, enferma de lepra. La mete otra vez, la saca, y la mano volvió a la normalidad. Y si eso tampoco alcanza, toma agua del río y échala en la tierra, y el agua se va a convertir en sangre."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ד י",
+    "רש״י שמות ד י",
+    "שמות ד יא",
+    "שמות ד יב"
+   ],
+   "text": "Durante siete días enteros el Dios de los judíos convence a Moisés. Y Moisés dice: no soy hombre de palabras. Me cuesta hablar. Y el Dios de los judíos responde: ¿quién le dio la boca al hombre? Yo. Ve, y Yo estaré con tu boca, y te enseñaré qué decir."
+  },
+  {
+   "id": 17,
+   "kind": "source",
+   "refs": [
+    "שמות ד יג",
+    "רש״י שמות ד י",
+    "שמות ד יד",
+    "רש״י שמות ד יד",
+    "שמות ד טז",
+    "שמות ד יז"
+   ],
+   "text": "Pero Moisés pide: envía a otro. No quiere tener un papel más grande que Aarón, su hermano mayor. Y el Dios de los judíos dice: Aarón ya está saliendo a tu encuentro. Y cuando te vea, se va a alegrar en su corazón. Aarón hablará por ti al pueblo. Y este bastón, llévalo contigo. Con él harás las señales."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ],
+ "lang": "es",
+ "translated_from": "script.he.json"
+}

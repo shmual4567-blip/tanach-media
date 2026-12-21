@@ -1,0 +1,17 @@
+<!doctype html><html><body style="margin:0;background:#F6EFE2">
+<svg id="s" width="1920" height="1080" viewBox="0 0 1920 1080">
+<g id="fig" stroke="#2B2622" stroke-width="5" fill="none" stroke-linecap="round">
+ <circle cx="0" cy="0" r="55" fill="#F6EFE2"/>
+ <circle id="eyeL" cx="-18" cy="-5" r="6" fill="#2B2622"/><circle id="eyeR" cx="18" cy="-5" r="6" fill="#2B2622"/>
+ <path id="mouth" d="M-18 22 Q0 32 18 22"/>
+ <path d="M0 55 L0 230 M0 230 L-40 360 M0 230 L40 360"/>
+ <path id="arm" d="M0 100 L-70 180 M0 100 L70 180"/>
+</g></svg>
+<script>
+window.setT=t=>{const x=500+Math.min(t/4,1)*700, b=Math.sin(t*6)*6;
+ document.getElementById('fig').setAttribute('transform',`translate(${x},${420+b})`);
+ const blink=(t%3)>2.85?0.15:1;
+ for(const id of['eyeL','eyeR'])document.getElementById(id).setAttribute('transform',`scale(1,${blink})`);
+ const w=t>5?Math.sin((t-5)*4)*40:0;
+ document.getElementById('arm').setAttribute('d',`M0 100 L-70 180 M0 100 L70 ${180-w-60*(t>5)}`);};
+</script></body></html>

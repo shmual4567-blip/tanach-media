@@ -1,0 +1,168 @@
+{
+ "episode": "vaera-5787-b",
+ "parasha": "וארא",
+ "part": 2,
+ "shabbat": "2027-01-09",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "The Nile Turns to Blood",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ז כ",
+    "שמות ז כא"
+   ],
+   "text": "Aaron strikes the waters of the Nile with his staff, and the whole river turns to blood. The fish die, and the smell is terrible."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "The Nile is the heart of Egypt. They drink from it, they water their fields from it. How did this happen? Let's go back to the morning."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ז יד",
+    "שמות ז טו",
+    "רש״י שמות ז טו"
+   ],
+   "text": "God Almighty tells Moses: Pharaoh's heart is hard. Go to him in the morning, when he goes out to the Nile. Pharaoh tells everyone he is a god, that he doesn't need things like ordinary people. So he gets up early and goes out to the Nile alone."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ז טז",
+    "שמות ז יז"
+   ],
+   "text": "Moses waits for him on the riverbank, staff in hand, and says: God Almighty sent me. Let my people go. If not, the waters of the Nile will turn to blood."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ז יט",
+    "רש״י שמות ז יט"
+   ],
+   "text": "But Moses doesn't strike the water himself. God Almighty tells him: have Aaron do it. Why? Because when Moses was a baby, the Nile protected him, in the basket. Moses doesn't strike something that once helped him."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ז יט",
+    "רש״י שמות ז יט",
+    "שמות ז כא"
+   ],
+   "text": "And there is blood everywhere. In the rivers, in the canals, in the ponds, even in the water in jars inside the houses. All over Egypt."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ז כב",
+    "שמות ז כג",
+    "שמות ז כד"
+   ],
+   "text": "Pharaoh's sorcerers do something similar with their spells, and Pharaoh just turns around and goes home. And the Egyptians? They dig holes by the river, to find a little water to drink."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ז כו",
+    "שמות ז כז",
+    "שמות ז כח",
+    "שמות ז כה"
+   ],
+   "text": "A week goes by, and Moses comes to Pharaoh again: Let my people go. If not, frogs will fill the whole land. Your house, your bedroom, your bed, even the ovens and the dough."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ח ב",
+    "רש״י שמות ח ב"
+   ],
+   "text": "Aaron stretches out his hand over the water, and the frogs come up and cover all of Egypt. There is a midrash that says at first only one frog came out, and every time the Egyptians hit it, more and more frogs came out of it."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ח ד",
+    "שמות ח ה",
+    "שמות ח ו",
+    "רש״י שמות ח ו"
+   ],
+   "text": "This time Pharaoh gives in. He calls Moses and Aaron: Pray to God Almighty to take away the frogs, and I will let the people go. Moses asks: When do you want them gone? Pharaoh says: Tomorrow. And Moses answers: Fine. So that you'll know there is none like God Almighty."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ח ט",
+    "שמות ח י",
+    "רש״י שמות ח י",
+    "שמות ח ז"
+   ],
+   "text": "And the next day, the frogs die. In the houses, in the yards, in the fields. Only in the Nile do they stay. The Egyptians pile them up in heaps, and the whole land stinks."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ח יא",
+    "רש״י שמות ח יא"
+   ],
+   "text": "But as soon as Pharaoh sees he has some relief, he hardens his heart again. And he doesn't let anyone go."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ח יב",
+    "רש״י שמות ח יב",
+    "שמות ח יג"
+   ],
+   "text": "So the third plague comes. Again Aaron strikes, not Moses. This time he strikes the dust. Because the dust once helped Moses, when he killed the Egyptian and hid him in the sand."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ח יג"
+   ],
+   "text": "And all the dust of Egypt turns into lice. On people, on animals, everywhere."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ח יד",
+    "רש״י שמות ח יד",
+    "שמות ח טו",
+    "רש״י שמות ח טו"
+   ],
+   "text": "The sorcerers try to do this too, and they can't. They stand before Pharaoh and tell him: This is not magic. This is from God Almighty. But Pharaoh doesn't listen to them."
+  },
+  {
+   "id": 16,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Three plagues, and Pharaoh still won't let them go. But the plagues are only beginning."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

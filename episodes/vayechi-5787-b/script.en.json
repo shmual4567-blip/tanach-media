@@ -1,0 +1,179 @@
+{
+ "episode": "vayechi-5787-b",
+ "lang": "en",
+ "title": "Jacob's Blessings",
+ "translated_from": "he",
+ "note": "Owner terms: God/Dios, the Jewish people/el pueblo judío, Bible stories CTA; Latin-American Spanish.",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "בראשית מט א",
+    "רש\"י בראשית מט א"
+   ],
+   "text": "Jacob calls all twelve of his sons. Come, gather around, I want to tell you what will happen at the end of days. But as soon as he begins, the holy spirit leaves him, and the secret is hidden from him. So instead, he begins to speak to each one of them."
+  },
+  {
+   "id": 2,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ג",
+    "בראשית מט ד",
+    "רש\"י בראשית מט ג",
+    "רש\"י בראשית מט ד"
+   ],
+   "text": "He starts with Reuben, the firstborn. Reuben, you are my firstborn, my first strength. You could have been above all your brothers. But you were quick to anger, like rushing water. And because of that, you won't receive everything that could have been yours."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ה",
+    "בראשית מט ז",
+    "רש\"י בראשית מט ה",
+    "רש\"י בראשית מט ז"
+   ],
+   "text": "Then Simeon and Levi. You two acted together, in anger, both in the city of Shechem and against Joseph. Cursed be your anger, it is too fierce. But notice: Jacob doesn't curse them, only their anger. And so he scatters them among all the tribes, so they won't be together."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ח",
+    "רש\"י בראשית מט ח"
+   ],
+   "text": "Now it's Judah's turn. And Judah starts to step back. He is afraid his father will bring up his mistakes too. But Jacob turns to him warmly: Judah, you are not like them. Your brothers will praise you. You will defeat your enemies."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "בראשית מט ט",
+    "רש\"י בראשית מט ט",
+    "בראשית מט י",
+    "רש\"י בראשית מט י"
+   ],
+   "text": "You are like a lion cub that grows into a lion. From you will come the kings of the Jewish people, David and Solomon. And the kingship will not leave you, until the Messiah comes."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "בראשית מט יא",
+    "רש\"י בראשית מט יא",
+    "בראשית מט יב",
+    "רש\"י בראשית מט יב"
+   ],
+   "text": "And your land will be full of wine and milk. So many vines, you could tie a donkey to a single vine and load it with all of its grapes."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "בראשית מט יג",
+    "רש\"י בראשית מט יג"
+   ],
+   "text": "Zebulun. You will live by the sea, by the harbor, where the ships come in. You will be a merchant."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "בראשית מט יד",
+    "בראשית מט טו",
+    "רש\"י בראשית מט יד",
+    "רש\"י בראשית מט טו"
+   ],
+   "text": "Issachar. You are like a strong donkey, carrying a heavy load. Only your load is the Torah. You will carry the Torah, and teach it to all your brothers."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "בראשית מט טז",
+    "בראשית מט יז",
+    "רש\"י בראשית מט טז",
+    "רש\"י בראשית מט יז"
+   ],
+   "text": "Dan. You will fight for your people. From you will come Samson, who will fight the Philistines. You will be like a snake on the road, that bites the horse's heel, and the rider falls backward."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כ",
+    "רש\"י בראשית מט כ",
+    "בראשית מט כא",
+    "רש\"י בראשית מט כא"
+   ],
+   "text": "Asher. Your land will have so many olives that oil will flow like a spring. And Naphtali. You are like a deer that runs fast. In your land, the fruit ripens fast."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כב",
+    "רש\"י בראשית מט כב",
+    "בראשית מט כג",
+    "רש\"י בראשית מט כג",
+    "בראשית מט כד",
+    "רש\"י בראשית מט כד"
+   ],
+   "text": "And then, Joseph. Joseph, you have a special grace. But what you went through. Your brothers fought you, Potiphar and his wife put you in prison. And still you stayed strong. God, the God of Jacob, helped you, and from there you became a leader."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כה",
+    "בראשית מט כו",
+    "רש\"י בראשית מט כה"
+   ],
+   "text": "When Potiphar's wife tried to make you sin, your heart stayed with God. And so my blessings, even stronger than my parents' blessings, will rest on your head."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כז",
+    "רש\"י בראשית מט כז"
+   ],
+   "text": "And finally, Benjamin. You are like a wolf, strong and quick. From you will come King Saul, who will defeat the enemies all around."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כח",
+    "רש\"י בראשית מט כח"
+   ],
+   "text": "And so, each one received a blessing meant only for him. And at the same time, all of them were included in everyone's blessings."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "בראשית מט כט",
+    "בראשית מט ל",
+    "בראשית מט לא"
+   ],
+   "text": "Then he asks all of them: Bury me with my fathers, in the Cave of Machpelah, in the land of Canaan. There Abraham and Sarah are buried, Isaac and Rebecca. And there I buried Leah."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "בראשית מט לג",
+    "רש\"י בראשית מט לג"
+   ],
+   "text": "Jacob finishes speaking to his sons. He draws his feet into the bed, and is gathered to his people. And notice: the Torah doesn't say that Jacob died. And our sages say: Jacob our father did not die."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

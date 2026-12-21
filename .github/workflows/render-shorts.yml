@@ -1,0 +1,33 @@
+name: Render shorts
+on:
+  workflow_dispatch:
+    inputs:
+      episode: { description: "episode id", required: true }
+permissions:
+  contents: write
+jobs:
+  shorts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: npm i --no-save playwright@1 && npx playwright install --with-deps chromium
+      - name: Get narration
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: mkdir -p out && cd out && gh release download narration-${{ inputs.episode }} -p 'timeline.json' -p 'track.*.m4a'
+      - name: Render
+        run: |
+          E=episodes/${{ inputs.episode }}
+          for s in $(node -e "console.log(require('./$E/shorts.json').shorts.map(x=>x.id).join(' '))"); do
+            for l in he en es; do node pipeline/render/short.js $E engine/ep-${{ inputs.episode }}.js out/timeline.json $s $l out/shorts 24; done
+          done
+          ls -la out/shorts
+      - name: Release (internal review only)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          T=shorts-${{ inputs.episode }}
+          gh release delete $T -y --cleanup-tag 2>/dev/null || true
+          gh release create $T out/shorts/*.mp4 episodes/${{ inputs.episode }}/thumbs/*.png --prerelease --title "Shorts ${{ inputs.episode }} (internal)" --notes "שורטים ותמונות ממוזערות לבדיקה פנימית. לא לפרסום."

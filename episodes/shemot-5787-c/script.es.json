@@ -1,0 +1,173 @@
+{
+ "episode": "shemot-5787-c",
+ "parasha": "שמות",
+ "part": 3,
+ "shabbat": "2027-01-02",
+ "title": "Paja y ladrillos",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ה יב",
+    "שמות ה יג"
+   ],
+   "text": "En todo Egipto, la gente se agacha en los campos buscando paja. Juntan toda la paja que encuentran. Porque desde hoy, el Faraón ya no les da paja para hacer ladrillos. Pero los ladrillos tienen que hacerlos exactamente igual que antes."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¿Cómo pasó esto? Si Moisés vino a salvarlos. Volvamos atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ד יח",
+    "רש״י שמות ד יח"
+   ],
+   "text": "Moisés vuelve a Jetró, su suegro, porque le prometió que no se iría sin permiso. Le dice: quiero volver a mis hermanos en Egipto. Y Jetró le dice: ve en paz."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ד יט",
+    "רש״י שמות ד יט",
+    "שמות ד כ"
+   ],
+   "text": "El Dios de los judíos le dice a Moisés: puedes volver. Los que querían matarte, Datán y Abiram, se volvieron pobres, y el pobre se considera como muerto. Moisés sube a su esposa y a sus hijos al burro, toma en la mano el bastón del Dios de los judíos, y sale al camino."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ד כא",
+    "שמות ד כב",
+    "שמות ד כג",
+    "רש״י שמות ד כא"
+   ],
+   "text": "El Dios de los judíos le dice: cuando llegues, haz ante el Faraón todos los prodigios que pondré en tu mano. Pero Yo endureceré su corazón, y no dejará ir al pueblo. Entonces dile: así dice el Dios de los judíos: el pueblo judío es mi hijo primogénito. Deja ir a mi hijo. Y si no lo dejas, mataré a tu hijo primogénito."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ד כז",
+    "שמות ד כח"
+   ],
+   "text": "Al mismo tiempo, el Dios de los judíos le dice a Aarón: sal al encuentro de Moisés, al desierto. Aarón sale, encuentra a Moisés en el monte del Dios de los judíos, y lo besa. Y Moisés le cuenta todo: lo que dijo el Dios de los judíos, y qué señales tiene que hacer."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ד כט",
+    "שמות ד ל",
+    "שמות ד לא"
+   ],
+   "text": "Llegan a Egipto, y reúnen a todos los ancianos del pueblo judío. Aarón habla, y hace las señales frente a todos. Y el pueblo cree. Cuando oyen que el Dios de los judíos vio su sufrimiento, se inclinan."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ה א",
+    "רש״י שמות ה א",
+    "שמות ג יח"
+   ],
+   "text": "Ahora van al Faraón. Los ancianos tenían que ir con ellos, pero en el camino tienen miedo y se escapan, uno tras otro. Hasta que al final, solo Moisés y Aarón entran al palacio."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ה א",
+    "שמות ה ב"
+   ],
+   "text": "Le dicen al Faraón: así dice el Dios de Israel: deja ir a mi pueblo, para que me celebren en el desierto. Y el Faraón responde: ¿quién es el Dios de los judíos, para que yo lo escuche? No lo conozco. Y a Israel tampoco lo dejo ir."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ה ג",
+    "שמות ה ד",
+    "שמות ה ה"
+   ],
+   "text": "Ellos piden: déjanos ir tres días al desierto, a ofrecer sacrificios al Dios de los judíos. Y el Faraón responde: ¿por qué distraen al pueblo de su trabajo? Hay tantos trabajadores acá, ¿y ustedes los paran? ¡Vuelvan a su trabajo!"
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ה ו",
+    "שמות ה ז",
+    "שמות ה ח",
+    "שמות ה ט"
+   ],
+   "text": "Ese mismo día, el Faraón da una orden a los capataces: desde hoy, no les den paja. Que vayan ellos a buscarla. Pero la cantidad de ladrillos, no la bajen ni en un ladrillo. Son unos vagos, por eso gritan: vamos a ofrecer sacrificios al Dios de los judíos. Háganles más pesado el trabajo, que no tengan tiempo para tonterías."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ה י",
+    "שמות ה יב",
+    "שמות ה יג",
+    "שמות ה יד",
+    "רש״י שמות ה ו"
+   ],
+   "text": "Y así, el pueblo se dispersa por todo Egipto buscando paja. Los capataces egipcios los presionan: terminen los ladrillos de hoy, como antes. Sobre los trabajadores hay oficiales del pueblo judío. Y cuando no alcanzan los ladrillos, los egipcios golpean a los oficiales."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ה טו",
+    "שמות ה טז",
+    "שמות ה יז",
+    "שמות ה יח"
+   ],
+   "text": "Los oficiales van al Faraón y gritan: ¿por qué haces esto a tus siervos? No nos dan paja, nos exigen ladrillos, y nos golpean. Y el Faraón responde: ¡son vagos, vagos! Por eso dicen: vamos a ofrecer sacrificios al Dios de los judíos. Vayan a trabajar. Paja no van a recibir, y los ladrillos serán exactamente la misma cantidad."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ה כ",
+    "שמות ה כא"
+   ],
+   "text": "Al salir del Faraón, se encuentran con Moisés y Aarón, que los están esperando. Y les dicen: que el Dios de los judíos los vea y los juzgue. Por culpa de ustedes el Faraón nos odia. Le pusieron una espada en la mano para matarnos."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ה כב",
+    "שמות ה כג"
+   ],
+   "text": "Moisés vuelve al Dios de los judíos y pregunta: ¿por qué le hiciste mal a este pueblo? ¿Por qué me enviaste? Desde que vine al Faraón a hablar en tu nombre, todo se puso peor para ellos. Y a tu pueblo, todavía no lo salvaste."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ו א",
+    "רש״י שמות ו א"
+   ],
+   "text": "Y el Dios de los judíos le responde: ahora vas a ver lo que le voy a hacer al Faraón. Con mano fuerte los va a dejar ir. Con mano fuerte hasta los va a echar de su tierra, tan rápido que no van a tener tiempo ni de preparar comida para el camino."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ],
+ "lang": "es",
+ "translated_from": "script.he.json"
+}

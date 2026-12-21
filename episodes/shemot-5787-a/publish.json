@@ -1,0 +1,92 @@
+{
+ "episode": "shemot-5787-a",
+ "part": 1,
+ "status": "draft",
+ "default_language": "en",
+ "category": "Education",
+ "made_for_kids": false,
+ "synthetic_content_disclosure": true,
+ "schedule": {
+  "timezone": "America/Argentina/Buenos_Aires",
+  "publish_at": "2026-12-27T12:00",
+  "note": "שבוע פרשת שמות (שבת 2.1.2027): ראשון 27.12, שלישי 29.12, חמישי 31.12."
+ },
+ "audio_tracks": {
+  "en": "main audio of the uploaded video",
+  "he": "owner adds as audio track in YouTube Studio (API cannot)",
+  "es": "owner adds as audio track in YouTube Studio (API cannot)"
+ },
+ "title": {
+  "he": "למה פרעה זרק גם את התינוקות המצרים ליאור? | שמות, חלק א׳",
+  "en": "Why Did Pharaoh Throw Even Egyptian Babies into the Nile? | Shemot, Part 1",
+  "es": "¿Por qué el Faraón tiró al Nilo hasta a los bebés egipcios? | Shemot, parte 1"
+ },
+ "description": {
+  "he": "פרעה גוזר על כל התינוקות, ואמא אחת שמה את הבן שלה בתיבה קטנה על הנהר. מה יקרה לו?\n\nמקורות: שמות א, א – ב, י, ופירוש רש״י.\n\nנוסח המקרא ופירוש רש״י: ויקיטקסט, CC BY-SA 4.0. קריינות: BlueTTS (MIT, קול מ-LibriTTS-R, CC BY 4.0) ו-Kokoro-82M (Apache-2.0).\nהסרטון הופק בעזרת בינה מלאכותית (ציור, קריינות ותרגום), ונבדק מול המקורות.",
+  "en": "Pharaoh decrees against all the baby boys, and one mother places her son in a little basket on the river. What will happen to him?\n\nSources: Exodus 1:1 – 2:10, with Rashi.\n\nTorah text and Rashi: Hebrew Wikisource, CC BY-SA 4.0. Narration: BlueTTS (MIT, voice from LibriTTS-R, CC BY 4.0) and Kokoro-82M (Apache-2.0).\nMade with the help of AI (drawing, narration and translation) and checked against the sources.",
+  "es": "El Faraón decreta contra todos los bebés varones, y una madre pone a su hijo en una canastita en el río. ¿Qué le va a pasar?\n\nFuentes: Éxodo 1:1 – 2:10, con Rashi.\n\nTexto de la Torá y Rashi: Wikisource en hebreo, CC BY-SA 4.0. Narración: BlueTTS (MIT, voz de LibriTTS-R, CC BY 4.0) y Kokoro-82M (Apache-2.0).\nHecho con ayuda de inteligencia artificial (dibujo, narración y traducción) y verificado con las fuentes."
+ },
+ "tags": {
+  "he": [
+   "פרשת השבוע",
+   "שמות",
+   "משה רבינו",
+   "יציאת מצרים",
+   "סיפורי תורה"
+  ],
+  "en": [
+   "Torah stories",
+   "Bible stories",
+   "Moses",
+   "Exodus",
+   "baby Moses",
+   "Shemot"
+  ],
+  "es": [
+   "historias de la Biblia",
+   "Moisés",
+   "Éxodo",
+   "bebé Moisés",
+   "Torá",
+   "Shemot"
+  ]
+ },
+ "thumbnail": "thumbs/thumb.en-es.png",
+ "thumb": {
+  "beat": 13,
+  "p": 0.85,
+  "scale": 1.3,
+  "dx": -530,
+  "dy": -170,
+  "en": [
+   "Why Even the",
+   "Egyptian Babies?"
+  ],
+  "es": [
+   "¿Por qué también",
+   "los bebés egipcios?"
+  ],
+  "badge": "Shemot · Part 1 · Parte 1"
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "beats": [
+    12,
+    13,
+    14
+   ],
+   "title": {
+    "he": "תינוק בתיבה על הנהר",
+    "en": "A Baby in a Basket on the River",
+    "es": "Un bebé en una canasta en el río"
+   },
+   "publish_at": "2026-12-27T18:00",
+   "langs": [
+    "he",
+    "en",
+    "es"
+   ]
+  }
+ ]
+}

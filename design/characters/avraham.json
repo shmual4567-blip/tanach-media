@@ -1,0 +1,18 @@
+{
+ "name": "אברהם אבינו",
+ "kind": "robe",
+ "faceless": true,
+ "tzadik": true,
+ "head": "cloth",
+ "headColor": "#FAF7F0",
+ "band": "#27395F",
+ "cloth": "#DCCAA8",
+ "cloth2": "#C2AA80",
+ "belt": "#C9744F",
+ "beard": "#F4F2EE",
+ "skin": "#EAC6A3",
+ "seed": 41,
+ "id": "avraham",
+ "status": "pending-approval",
+ "detail": 2
+}

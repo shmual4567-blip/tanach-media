@@ -1,0 +1,185 @@
+{
+ "episode": "beshalach-5787-b",
+ "parasha": "בשלח",
+ "part": 2,
+ "shabbat": "2027-01-23",
+ "style": "story-v5-spoken",
+ "status": "draft-for-owner-approval",
+ "title": "Pan del cielo",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות טו א",
+    "רש\"י שמות טו א"
+   ],
+   "text": "El mar se cerró, y el ejército de Egipto desapareció. El pueblo está parado mirando. Y entonces, Moisés siente en el corazón que quiere cantar."
+  },
+  {
+   "id": 2,
+   "kind": "source",
+   "refs": [
+    "שמות טו א",
+    "שמות טו כ",
+    "רש\"י שמות טו כ",
+    "רש\"י שמות טו כא"
+   ],
+   "text": "Moisés empieza a cantar, y todos los hombres cantan con él. Y Miriam, la hermana de Aarón, toma un tambor en la mano. Todas las mujeres salen detrás de ella, tocando, bailando, y cantándole al Dios de los judíos."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "רש\"י שמות טו כ"
+   ],
+   "text": "Un momento, ¿de dónde sacaron tambores en medio del desierto? Esas mujeres justas estaban seguras de que el Dios de los judíos les iba a hacer milagros. Así que ya cuando salieron de Egipto, empacaron tambores."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות טו כב",
+    "רש\"י שמות טו כב"
+   ],
+   "text": "Y otra sorpresa los espera. Los egipcios habían adornado sus caballos con oro, plata y piedras preciosas, y ahora todos esos tesoros están en el mar. El pueblo junta y junta, y no se quiere ir. Moisés tiene que arrastrarlos de ahí, hacia adelante, al desierto."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות טו כב",
+    "שמות טו כג",
+    "שמות טו כד"
+   ],
+   "text": "Tres días caminan por el desierto, y no hay agua. Y entonces, por fin, ¡encuentran agua! Pero el agua es amarga. No se puede tomar. Por eso llamaron a ese lugar Mará. Y el pueblo viene a Moisés con quejas: ¿Qué vamos a tomar ahora?"
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות טו כה"
+   ],
+   "text": "Moisés le grita al Dios de los judíos. Y el Dios de los judíos le muestra un pedazo de madera. Moisés tira la madera al agua, y el agua se vuelve dulce."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות טו כז",
+    "רש\"י שמות טו כז"
+   ],
+   "text": "De ahí siguen a Elim. Y ahí, un lugar increíble: doce manantiales de agua, uno para cada tribu, y setenta palmeras de dátiles, como el número de los ancianos. Y acampan ahí, junto al agua."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות טז א",
+    "רש\"י שמות טז א",
+    "שמות טז ב",
+    "שמות טז ג"
+   ],
+   "text": "Pero entonces se termina la comida. La masa que trajeron de Egipto, después de un mes entero de camino, se acabó. Y el pueblo se queja otra vez: En Egipto nos sentábamos junto a ollas de carne, y comíamos todo el pan que queríamos. ¡Y acá, en el desierto, nos vamos a morir de hambre!"
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות טז ד",
+    "שמות טז יב"
+   ],
+   "text": "Y el Dios de los judíos le dice a Moisés: Les voy a bajar pan del cielo. A la tarde van a comer carne, y a la mañana van a tener pan hasta quedar satisfechos."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות טז יג",
+    "רש\"י שמות טז יג"
+   ],
+   "text": "A la tarde, llegan unos pájaros gordos, que se llaman codornices, y cubren todo el campamento."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות טז יג",
+    "שמות טז יד",
+    "רש\"י שמות טז יג",
+    "רש\"י שמות טז יד",
+    "רש\"י שמות טז לא"
+   ],
+   "text": "Y a la mañana, alrededor de todo el campamento hay una capa de rocío. Cuando sale el sol, el rocío se va, y debajo aparece algo fino, blanco y redondo, como escarcha en el suelo. Una capa de rocío abajo, y una capa de rocío arriba, como si alguien lo hubiera guardado en una caja."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות טז טו",
+    "שמות טז לא"
+   ],
+   "text": "El pueblo mira, y todos se preguntan: ¿Qué es esto? Y Moisés dice: Este es el pan que el Dios de los judíos les dio. Y lo llamaron maná. ¿Y el sabor? Como masa frita en miel."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות טז טז",
+    "שמות טז יז",
+    "שמות טז יח",
+    "רש\"י שמות טז יז"
+   ],
+   "text": "Todos salen a juntar. Algunos juntan mucho, y otros juntan poco. Pero cuando llegan a casa y miden, descubren algo increíble: todos tienen exactamente la misma cantidad. Ni más, ni menos."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות טז יט",
+    "שמות טז כ",
+    "שמות טז כא",
+    "רש\"י שמות טז כא"
+   ],
+   "text": "Moisés les dice: No dejen nada para mañana. Pero algunos no escuchan, y dejan. Y a la mañana, lo que dejaron apesta y está lleno de gusanos. Y lo que queda en el campo se derrite con el sol."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות טז כב",
+    "רש\"י שמות טז כב",
+    "שמות טז כג"
+   ],
+   "text": "El viernes pasa algo raro. Todos juntan como siempre, pero en casa descubren que tienen el doble. Y Moisés explica: Mañana es Shabat. Lo que quieran hornear, horneenlo hoy. Y lo que sobre, guárdenlo para mañana."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות טז כד",
+    "שמות טז כה",
+    "שמות טז כז"
+   ],
+   "text": "Y esta vez, lo que sobra no apesta, y no tiene ni un gusano. En Shabat, algunos salen igual a buscar. Pero en el campo no hay nada."
+  },
+  {
+   "id": 17,
+   "kind": "source",
+   "refs": [
+    "שמות טז לב",
+    "שמות טז לג",
+    "שמות טז לה"
+   ],
+   "text": "Moisés le dice a Aarón: Tomá un frasco, poné maná adentro, y guardalo para las generaciones. Para que las próximas generaciones también vean el pan con el que el Dios de los judíos nos alimentó en el desierto. Y durante cuarenta años, eso es lo que comió el pueblo judío."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

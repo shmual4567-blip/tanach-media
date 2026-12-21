@@ -1,0 +1,158 @@
+{
+ "episode": "beshalach-5787-c",
+ "parasha": "בשלח",
+ "part": 3,
+ "shabbat": "2027-01-23",
+ "style": "story-v5-spoken",
+ "status": "draft-for-owner-approval",
+ "title": "Moses' Hands",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יז א"
+   ],
+   "text": "The Jewish people keep going through the desert, and arrive at a place called Rephidim. They stop there. But in Rephidim there's no water. Not even a drop."
+  },
+  {
+   "id": 2,
+   "kind": "source",
+   "refs": [
+    "שמות יז ב",
+    "רש\"י שמות יז ב"
+   ],
+   "text": "The people come to Moses complaining: Give us water! And Moses tells them: Why are you fighting with me? Why are you testing God Almighty, whether He can give you water in the desert?"
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יז ג"
+   ],
+   "text": "But the people are thirsty, and keep complaining: Why did you take us out of Egypt? So we'd die here of thirst? Us, our children, and our animals?"
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יז ד",
+    "רש\"י שמות יז ד"
+   ],
+   "text": "Moses cries out to God Almighty: What do I do with this people? A little more, and they'll throw stones at me!"
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יז ה",
+    "רש\"י שמות יז ה"
+   ],
+   "text": "And God Almighty tells him: Walk in front of the people, and see if they really throw stones at you. Take some of the elders with you, and take your staff. The same staff that struck the Nile in Egypt. Until today they've only seen it bring plagues. Now they'll see it can bring good things too."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יז ו",
+    "רש\"י שמות יז ה"
+   ],
+   "text": "God Almighty says: I will stand there before you, on the rock at Horeb. Strike the rock, and water will come out of it. Moses strikes the rock, in front of the elders, and the water bursts out. And the elders see: this isn't some old spring. This water came out of the rock through Moses, right before their eyes."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יז ז"
+   ],
+   "text": "And they called that place Massah and Meribah. Because there the people quarreled, and there they tested God Almighty, and asked: Is God Almighty with us, or not?"
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "רש\"י שמות יז ח"
+   ],
+   "text": "It's like a father who lifted his son onto his shoulders and set out on the road. Every time the son sees something, he says: Dad, get me that. And the father gives it to him. Once, and again, and again. Then they meet someone on the way, and the son asks him: Have you seen my father?"
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "רש\"י שמות יז ח"
+   ],
+   "text": "The father says to him: You don't know where I am? And puts him down from his shoulders. And a dog comes, and bites him."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יז ח",
+    "רש\"י שמות יז ח"
+   ],
+   "text": "And just like that, right after they asked whether God Almighty is with them, Amalek comes and attacks the Jewish people in Rephidim."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יז ט",
+    "שמות יז י"
+   ],
+   "text": "Moses tells Joshua: Choose men for us, and go out to fight Amalek. Tomorrow I'll stand on the hill, with God Almighty's staff in my hand. Joshua goes out to battle. And Moses, Aaron and Hur go up to the top of the hill."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יז יא",
+    "רש\"י שמות יז יב"
+   ],
+   "text": "Moses raises his hands to the sky, and prays. And this is how it works: as long as Moses' hands are up, the Jewish people win. And when he lowers them, Amalek wins."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות יז יב",
+    "רש\"י שמות יז יב"
+   ],
+   "text": "But Moses' hands get tired. Aaron and Hur bring a stone, and Moses sits on it. Not on a pillow, not on anything comfortable. Because Moses says: My people are in trouble now, so I will be in trouble with them."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות יז יב"
+   ],
+   "text": "Aaron on one side, and Hur on the other, hold up his hands. And Moses' hands stay up, in prayer, until the sun sets."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות יז יג"
+   ],
+   "text": "And Joshua weakens Amalek and his people, with the sword."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות יז יד",
+    "רש\"י שמות יז יד",
+    "שמות יז טו",
+    "רש\"י שמות יז טו"
+   ],
+   "text": "And God Almighty tells Moses: Write this in a book, so it won't be forgotten, and tell it to Joshua too: I will erase the memory of Amalek from the world. And Moses builds an altar, and calls it: God Almighty is my banner. Because here God Almighty did a great miracle for us."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

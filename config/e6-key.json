@@ -1,0 +1,80 @@
+{
+ "אנגלית-1.mp3": {
+  "engine": "kokoro",
+  "voice": "am_michael",
+  "pitch_hz": 113.0,
+  "cer": 0.058
+ },
+ "אנגלית-2.mp3": {
+  "engine": "kokoro",
+  "voice": "am_liam",
+  "pitch_hz": 126.0,
+  "cer": 0.05
+ },
+ "אנגלית-3.mp3": {
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "pitch_hz": 117.0,
+  "cer": 0.053
+ },
+ "אנגלית-4.mp3": {
+  "engine": "kokoro",
+  "voice": "am_echo",
+  "pitch_hz": 105.0,
+  "cer": 0.005
+ },
+ "אנגלית-5.mp3": {
+  "engine": "kokoro",
+  "voice": "am_onyx",
+  "pitch_hz": 83.0,
+  "cer": 0.053
+ },
+ "אנגלית-6.mp3": {
+  "engine": "kokoro",
+  "voice": "am_fenrir",
+  "pitch_hz": 131.0,
+  "cer": 0.056
+ },
+ "אנגלית-7.mp3": {
+  "engine": "piper",
+  "voice": "en_US-joe-medium",
+  "pitch_hz": 93.0,
+  "cer": 0.061
+ },
+ "אנגלית-8.mp3": {
+  "engine": "piper",
+  "voice": "en_US-bryce-medium",
+  "pitch_hz": 132.0,
+  "cer": 0.048
+ },
+ "אנגלית-9.mp3": {
+  "engine": "piper",
+  "voice": "en_US-john-medium",
+  "pitch_hz": 115.0,
+  "cer": 0.048
+ },
+ "ספרדית-1.mp3": {
+  "engine": "piper",
+  "voice": "es_MX-ald-medium",
+  "pitch_hz": 149.0,
+  "cer": 0.043
+ },
+ "ספרדית-2.mp3": {
+  "engine": "piper",
+  "voice": "es_MX-claude-high",
+  "pitch_hz": 185.0,
+  "cer": 0.026
+ },
+ "ספרדית-3.mp3": {
+  "engine": "kokoro",
+  "voice": "em_alex",
+  "pitch_hz": 127.0,
+  "cer": 0.018
+ },
+ "ספרדית-4.mp3": {
+  "engine": "kokoro",
+  "voice": "em_santa",
+  "pitch_hz": 129.0,
+  "cer": 0.061
+ }
+}

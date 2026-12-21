@@ -1,0 +1,173 @@
+{
+ "episode": "bo-5787-b",
+ "parasha": "בא",
+ "part": 2,
+ "shabbat": "2027-01-16",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "title": "Sangre en la puerta",
+ "lang": "es",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יב כב",
+    "שמות יב כג"
+   ],
+   "text": "En cada casa del pueblo judío, toman un manojo de hierbas, lo mojan en sangre, y tocan la entrada de la casa. Los dos costados de la puerta, y arriba. Esta noche, esa sangre los va a proteger."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "¿Por qué sangre en la puerta? Volvamos atrás."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יא א"
+   ],
+   "text": "El Dios de los judíos le dice a Moisés: Una plaga más voy a traer sobre el Faraón y sobre Egipto. Y después de eso, los va a dejar ir. Él mismo los va a echar de acá."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יא ב",
+    "רש״י שמות יא ב",
+    "שמות יא ג"
+   ],
+   "text": "Y el Dios de los judíos pide: Por favor, decile al pueblo que les pidan a los egipcios objetos de plata y objetos de oro. Porque el Dios de los judíos le prometió a Abraham que sus hijos iban a salir con grandes riquezas. Y el Dios de los judíos le da al pueblo gracia ante los ojos de los egipcios, y Moisés se vuelve un hombre muy importante para ellos."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יא ד",
+    "רש״י שמות יא ד",
+    "שמות יא ה"
+   ],
+   "text": "Moisés, todavía parado ante el Faraón, le dice: Cerca de la medianoche, el Dios de los judíos va a pasar por Egipto. Y todo primogénito en Egipto va a morir. Desde el primogénito del Faraón hasta el primogénito de la sirvienta que muele en el molino. Y también los primogénitos de los animales."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יא ו",
+    "שמות יא ז"
+   ],
+   "text": "Va a haber un gran grito en todo Egipto, como nunca hubo. Pero entre el pueblo judío, ni siquiera un perro va a ladrar."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יא ח",
+    "רש״י שמות יא ח"
+   ],
+   "text": "Y todos tus ministros van a venir a mí, se van a inclinar y van a decir: Salí, vos y todo tu pueblo. Y Moisés se va del Faraón, muy enojado."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות יב א",
+    "שמות יב ב",
+    "רש״י שמות יב ב"
+   ],
+   "text": "El Dios de los judíos les habla a Moisés y a Aarón. Rashi cuenta que el Dios de los judíos le mostró a Moisés la luna nueva, y le dijo: Este mes va a ser para ustedes el primer mes del año."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות יב ג",
+    "שמות יב ה",
+    "שמות יב ו",
+    "רש״י שמות יב ו"
+   ],
+   "text": "El diez del mes, cada familia toma un cordero. Un cordero sin ningún defecto, de un año. Lo cuidan y lo revisan hasta el catorce del mes, y entonces lo sacrifican, hacia la tarde."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יב ז",
+    "שמות יב ח",
+    "רש״י שמות יב ח"
+   ],
+   "text": "Toman un poco de la sangre, y la ponen en los dos costados de la entrada y arriba. Y a la noche comen la carne asada al fuego, con matzá y hierbas amargas. Hierbas amargas, para recordar cómo los egipcios les amargaron la vida."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יב יא",
+    "רש״י שמות יב יא"
+   ],
+   "text": "Y comen listos para el camino. El cinturón atado, los zapatos puestos, el bastón en la mano. Comen rápido. Y eso se llama Pésaj, porque el Dios de los judíos salta por encima de las casas del pueblo judío."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יב יב",
+    "שמות יב יג",
+    "רש״י שמות יב יג"
+   ],
+   "text": "Esa noche, el Dios de los judíos pasa por Egipto y golpea a todo primogénito. Y la sangre va a ser una señal para ustedes. El Dios de los judíos dice: Voy a ver que están ocupados con mis mandamientos, y voy a pasar por encima de ustedes."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות יב כא",
+    "רש״י שמות יב כא"
+   ],
+   "text": "Moisés llama a los ancianos del pueblo judío: El que tiene ovejas, que tome de las suyas. Y el que no tiene, que compre una en el mercado."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות יב כב",
+    "רש״י שמות יב כב"
+   ],
+   "text": "Y tomen un manojo de hisopo, mójenlo en la sangre, y toquen la entrada. Y nadie sale por la puerta de su casa hasta la mañana."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות יב כו",
+    "שמות יב כז",
+    "רש״י שמות יב כז"
+   ],
+   "text": "Y Moisés dice: Y cuando sus hijos pregunten, ¿qué es esto? Díganles: Este es el sacrificio de Pésaj para el Dios de los judíos, que pasó por encima de las casas del pueblo judío en Egipto. Y el pueblo se inclina, porque escucha buenas noticias: la redención, la tierra, y los hijos que todavía van a tener."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות יב כח",
+    "רש״י שמות יב כח"
+   ],
+   "text": "Y el pueblo judío va y hace exactamente lo que el Dios de los judíos ordenó. No se les escapa ni un detalle."
+  },
+  {
+   "id": 17,
+   "kind": "bridge",
+   "refs": [],
+   "text": "Todo está listo. La sangre en las puertas, el cordero en el fuego. Y ahora, llega la medianoche."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "Si quieren más historias de la Biblia como esta, sigan el canal."
+  }
+ ]
+}

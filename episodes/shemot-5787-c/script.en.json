@@ -1,0 +1,173 @@
+{
+ "episode": "shemot-5787-c",
+ "parasha": "שמות",
+ "part": 3,
+ "shabbat": "2027-01-02",
+ "title": "Straw and Bricks",
+ "style": "story-v5-spoken",
+ "status": "draft",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות ה יב",
+    "שמות ה יג"
+   ],
+   "text": "All over Egypt, people bend down in the fields looking for straw. They gather every bit of straw they can find. Because from now on, Pharaoh won't give them straw for making bricks. But the bricks, they have to make exactly like before."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "How did this happen? Moses came to save them. Let's go back."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות ד יח",
+    "רש״י שמות ד יח"
+   ],
+   "text": "Moses goes back to Jethro, his father-in-law, because he promised him he wouldn't leave without permission. He says: I want to go back to my brothers in Egypt. And Jethro tells him: go in peace."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות ד יט",
+    "רש״י שמות ד יט",
+    "שמות ד כ"
+   ],
+   "text": "God Almighty tells Moses: you can go back. The men who wanted to kill you, Dathan and Abiram, became poor, and a poor man is considered like dead. Moses puts his wife and sons on the donkey, takes God Almighty's staff in his hand, and sets out."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות ד כא",
+    "שמות ד כב",
+    "שמות ד כג",
+    "רש״י שמות ד כא"
+   ],
+   "text": "God Almighty tells him: when you arrive, do before Pharaoh all the wonders I'll put in your hand. But I will harden his heart, and he won't let the people go. Then tell him: this is what God Almighty says: the Jewish people are My firstborn son. Let My son go. And if you don't, I will kill your firstborn son."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות ד כז",
+    "שמות ד כח"
+   ],
+   "text": "At the same time, God Almighty tells Aaron: go out to meet Moses in the desert. Aaron goes, meets Moses at God Almighty's mountain, and kisses him. And Moses tells him everything: what God Almighty said, and which signs he has to do."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות ד כט",
+    "שמות ד ל",
+    "שמות ד לא"
+   ],
+   "text": "They arrive in Egypt and gather all the elders of the Jewish people. Aaron speaks and does the signs in front of everyone. And the people believe. When they hear that God Almighty has seen their suffering, they bow down."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות ה א",
+    "רש״י שמות ה א",
+    "שמות ג יח"
+   ],
+   "text": "Now they go to Pharaoh. The elders were supposed to come with them, but on the way they get scared and slip away, one after another. Until in the end, only Moses and Aaron walk into the palace."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות ה א",
+    "שמות ה ב"
+   ],
+   "text": "They tell Pharaoh: this is what God Almighty, the God of Israel, says: let My people go, so they can celebrate for Me in the desert. And Pharaoh answers: who is God Almighty, that I should listen to Him? I don't know Him. And I won't let Israel go either."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות ה ג",
+    "שמות ה ד",
+    "שמות ה ה"
+   ],
+   "text": "They ask: let us go three days into the desert, to bring offerings to God Almighty. And Pharaoh answers: why are you keeping the people from working? There are so many workers here, and you stop them? Go back to your work!"
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות ה ו",
+    "שמות ה ז",
+    "שמות ה ח",
+    "שמות ה ט"
+   ],
+   "text": "That same day, Pharaoh gives an order to the taskmasters: from now on, don't give them straw. Let them go find it themselves. But the number of bricks, don't lower it by even one brick. They're just lazy, that's why they're shouting: let's go bring offerings to God Almighty. Make the work heavier, so they have no time for nonsense."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות ה י",
+    "שמות ה יב",
+    "שמות ה יג",
+    "שמות ה יד",
+    "רש״י שמות ה ו"
+   ],
+   "text": "And so, the people scatter all over Egypt looking for straw. The Egyptian taskmasters press them: finish today's bricks, like before. Over the workers there are officers from the Jewish people. And when there aren't enough bricks, the Egyptians beat the officers."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות ה טו",
+    "שמות ה טז",
+    "שמות ה יז",
+    "שמות ה יח"
+   ],
+   "text": "The officers go to Pharaoh and cry out: why are you doing this to your servants? We get no straw, they demand bricks from us, and we get beaten. And Pharaoh answers: you're lazy, lazy! That's why you say: let's go bring offerings to God Almighty. Go work. You'll get no straw, and the bricks will be exactly the same number."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות ה כ",
+    "שמות ה כא"
+   ],
+   "text": "As they leave Pharaoh, they meet Moses and Aaron waiting for them. And they say: may God Almighty see and judge you. Because of you, Pharaoh hates us. You put a sword in his hand to kill us."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות ה כב",
+    "שמות ה כג"
+   ],
+   "text": "Moses turns back to God Almighty and asks: why have You done harm to this people? Why did You send me? Ever since I came to Pharaoh to speak in Your name, things have only gotten worse for them. And You still haven't saved Your people."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות ו א",
+    "רש״י שמות ו א"
+   ],
+   "text": "And God Almighty answers him: now you will see what I will do to Pharaoh. With a strong hand he will let them go. With a strong hand he will even drive them out of his land, so fast they won't even have time to prepare food for the road."
+  },
+  {
+   "id": 17,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ],
+ "lang": "en",
+ "translated_from": "script.he.json"
+}

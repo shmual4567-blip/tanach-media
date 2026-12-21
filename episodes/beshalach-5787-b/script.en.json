@@ -1,0 +1,185 @@
+{
+ "episode": "beshalach-5787-b",
+ "parasha": "בשלח",
+ "part": 2,
+ "shabbat": "2027-01-23",
+ "style": "story-v5-spoken",
+ "status": "draft-for-owner-approval",
+ "title": "Bread from Heaven",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות טו א",
+    "רש\"י שמות טו א"
+   ],
+   "text": "The sea has closed, and the army of Egypt is gone. The people stand and look. And then, Moses feels in his heart that he wants to sing."
+  },
+  {
+   "id": 2,
+   "kind": "source",
+   "refs": [
+    "שמות טו א",
+    "שמות טו כ",
+    "רש\"י שמות טו כ",
+    "רש\"י שמות טו כא"
+   ],
+   "text": "Moses starts to sing, and all the men sing with him. And Miriam, Aaron's sister, takes a drum in her hand. All the women follow her, drumming, dancing, and singing to God Almighty."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "רש\"י שמות טו כ"
+   ],
+   "text": "Wait, where did they get drums in the middle of the desert? These righteous women were sure that God Almighty would do miracles for them. So already when they left Egypt, they packed drums."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות טו כב",
+    "רש\"י שמות טו כב"
+   ],
+   "text": "And another surprise is waiting for them. The Egyptians had decorated their horses with gold, silver and precious stones, and now all those treasures are in the sea. The people gather and gather, and don't want to leave. Moses has to really pull them away, onward, into the desert."
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות טו כב",
+    "שמות טו כג",
+    "שמות טו כד"
+   ],
+   "text": "Three days they walk in the desert, and there's no water. And then, finally, they find water! But the water is bitter. You can't drink it. That's why they called the place Marah. And the people come to Moses complaining: What will we drink now?"
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות טו כה"
+   ],
+   "text": "Moses cries out to God Almighty. And God Almighty shows him a piece of wood. Moses throws the wood into the water, and the water becomes sweet."
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות טו כז",
+    "רש\"י שמות טו כז"
+   ],
+   "text": "From there they go on to Elim. And there, an amazing place: twelve springs of water, one for each tribe, and seventy date palms, like the number of the elders. And they camp there, by the water."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות טז א",
+    "רש\"י שמות טז א",
+    "שמות טז ב",
+    "שמות טז ג"
+   ],
+   "text": "But then the food runs out. The dough they took from Egypt, after a whole month on the road, is gone. And the people complain again: In Egypt we sat by pots of meat, and ate as much bread as we wanted. And here, in the desert, we'll starve!"
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות טז ד",
+    "שמות טז יב"
+   ],
+   "text": "And God Almighty tells Moses: I will bring down bread for you from the sky. In the evening you'll eat meat, and in the morning you'll have bread until you're full."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות טז יג",
+    "רש\"י שמות טז יג"
+   ],
+   "text": "In the evening, fat birds called quail arrive, and cover the whole camp."
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות טז יג",
+    "שמות טז יד",
+    "רש\"י שמות טז יג",
+    "רש\"י שמות טז יד",
+    "רש\"י שמות טז לא"
+   ],
+   "text": "And in the morning, all around the camp there's a layer of dew. When the sun comes up, the dew goes away, and underneath it appears something thin, white and round, like frost on the ground. A layer of dew below, and a layer of dew above, as if someone packed it in a box."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות טז טו",
+    "שמות טז לא"
+   ],
+   "text": "The people look, and everyone asks each other: What is this? And Moses says: This is the bread God Almighty has given you. And they called it manna. And the taste? Like dough fried in honey."
+  },
+  {
+   "id": 13,
+   "kind": "source",
+   "refs": [
+    "שמות טז טז",
+    "שמות טז יז",
+    "שמות טז יח",
+    "רש\"י שמות טז יז"
+   ],
+   "text": "Everyone goes out to gather. Some gather a lot, and some gather a little. But when they get home and measure, they discover something amazing: everyone has exactly the same amount. Not more, and not less."
+  },
+  {
+   "id": 14,
+   "kind": "source",
+   "refs": [
+    "שמות טז יט",
+    "שמות טז כ",
+    "שמות טז כא",
+    "רש\"י שמות טז כא"
+   ],
+   "text": "Moses tells them: Don't leave any for tomorrow. But some people don't listen, and leave some. And in the morning, what they left stinks and is full of worms. And what stays in the field melts in the sun."
+  },
+  {
+   "id": 15,
+   "kind": "source",
+   "refs": [
+    "שמות טז כב",
+    "רש\"י שמות טז כב",
+    "שמות טז כג"
+   ],
+   "text": "On Friday something strange happens. Everyone gathers as usual, but at home they find they have double. And Moses explains: Tomorrow is Shabbat. Whatever you want to bake, bake today. And whatever is left, keep for tomorrow."
+  },
+  {
+   "id": 16,
+   "kind": "source",
+   "refs": [
+    "שמות טז כד",
+    "שמות טז כה",
+    "שמות טז כז"
+   ],
+   "text": "And this time, what's left doesn't stink, and there's not a single worm in it. On Shabbat, some people go out to look anyway. But in the field there's nothing."
+  },
+  {
+   "id": 17,
+   "kind": "source",
+   "refs": [
+    "שמות טז לב",
+    "שמות טז לג",
+    "שמות טז לה"
+   ],
+   "text": "Moses tells Aaron: Take a jar, put manna in it, and keep it for the generations. So that future generations will also see the bread God Almighty fed us in the desert. And for forty years, that's what the Jewish people ate."
+  },
+  {
+   "id": 18,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

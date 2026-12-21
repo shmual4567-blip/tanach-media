@@ -1,0 +1,143 @@
+{
+ "episode": "beshalach-5787",
+ "parasha": "בשלח",
+ "part": 1,
+ "shabbat": "2027-01-23",
+ "style": "story-v5-spoken",
+ "status": "draft-for-owner-approval",
+ "title": "The Sea Ahead, Pharaoh Behind",
+ "lang": "en",
+ "translated_from": "script.he.json",
+ "beats": [
+  {
+   "id": 1,
+   "kind": "source",
+   "refs": [
+    "שמות יד ט",
+    "שמות יד י",
+    "רש\"י שמות יד ו"
+   ],
+   "text": "Picture this. In front of them, a huge sea. And behind them, the whole army of Egypt racing toward them. Chariots, horses, soldiers, and Pharaoh himself riding first. And the Jewish people? Stuck in the middle. Nowhere to go."
+  },
+  {
+   "id": 2,
+   "kind": "bridge",
+   "refs": [],
+   "text": "How did they end up here? Let's go back a few days."
+  },
+  {
+   "id": 3,
+   "kind": "source",
+   "refs": [
+    "שמות יג יז",
+    "שמות יג יח",
+    "שמות יג כא",
+    "שמות יג כב"
+   ],
+   "text": "Pharaoh finally let them go, and they set out. But God Almighty didn't take them the short way. He led them around through the desert, toward the sea. By day, a great cloud went ahead of them and showed them the way. And at night, a pillar of fire lit up the darkness."
+  },
+  {
+   "id": 4,
+   "kind": "source",
+   "refs": [
+    "שמות יד ה",
+    "רש\"י שמות יד ה"
+   ],
+   "text": "Meanwhile, in Egypt. Pharaoh had sent some men to go along with the people. Three days pass, and they see the people have no plan to come back. They run to Pharaoh: They ran away! And Pharaoh and his ministers start to regret it. What have we done? We freed all our slaves!"
+  },
+  {
+   "id": 5,
+   "kind": "source",
+   "refs": [
+    "שמות יד ו",
+    "שמות יד ז",
+    "שמות יד ח",
+    "שמות יד ט",
+    "רש\"י שמות יד ו"
+   ],
+   "text": "Pharaoh doesn't wait. He gets his own chariot ready, and tells his men: Follow me, I'm going first. He takes six hundred of his best chariots, and all the other chariots of Egypt, and sets out after them. And in the end he finds them, camped by the sea."
+  },
+  {
+   "id": 6,
+   "kind": "source",
+   "refs": [
+    "שמות יד י",
+    "שמות יד יא",
+    "שמות יד יב"
+   ],
+   "text": "And now we're back at that moment. The people look up and see the Egyptians coming closer. They're terrified, and they cry out to God Almighty. And to Moses they say: Is this why you took us out? So we can die here in the desert? It would have been better to stay slaves in Egypt!"
+  },
+  {
+   "id": 7,
+   "kind": "source",
+   "refs": [
+    "שמות יד יג",
+    "שמות יד יד",
+    "שמות יד טו",
+    "שמות יד טז"
+   ],
+   "text": "And Moses tells them: Don't be afraid. You don't need to do anything, God Almighty will fight for you. And God Almighty tells Moses: Tell the people to move forward. And you, raise your staff, and stretch your hand over the sea."
+  },
+  {
+   "id": 8,
+   "kind": "source",
+   "refs": [
+    "שמות יד יט",
+    "שמות יד כ",
+    "רש\"י שמות יד יט",
+    "רש\"י שמות יד כ"
+   ],
+   "text": "Night falls. And the cloud, which always went in front of them, suddenly moves behind them. It stands right in the middle, between the people and the Egyptians, and all the arrows the Egyptians shoot get stuck in it. On the Egyptian side, darkness and fog. On the side of the Jewish people, the fire shines. And all night long, the Egyptians can't get any closer."
+  },
+  {
+   "id": 9,
+   "kind": "source",
+   "refs": [
+    "שמות יד כא",
+    "שמות יד כב"
+   ],
+   "text": "Moses stretches his hand over the sea. A strong wind blows all night, and the sea splits in two. And the Jewish people walk right into the sea, on dry ground. On the right, a wall of water. And on the left, a wall of water."
+  },
+  {
+   "id": 10,
+   "kind": "source",
+   "refs": [
+    "שמות יד כג",
+    "שמות יד כד",
+    "שמות יד כה",
+    "רש\"י שמות יד כד",
+    "רש\"י שמות יד כה"
+   ],
+   "text": "The Egyptians go into the sea after them. But toward morning, the ground under them turns to mud. The horses slip, the chariot wheels burn up, and the chariots can barely move. And the Egyptians say: Let's get out of here! God Almighty is fighting for them!"
+  },
+  {
+   "id": 11,
+   "kind": "source",
+   "refs": [
+    "שמות יד כו",
+    "שמות יד כז",
+    "שמות יד כח",
+    "רש\"י שמות יד כז"
+   ],
+   "text": "And Moses stretches his hand over the sea again, and the water comes back. The Egyptians, in their confusion, run right toward the water. And the sea closes over them. Pharaoh's whole army. Not one is left."
+  },
+  {
+   "id": 12,
+   "kind": "source",
+   "refs": [
+    "שמות יד כט",
+    "שמות יד ל",
+    "שמות יד לא",
+    "רש\"י שמות יד ל",
+    "שמות יד יג"
+   ],
+   "text": "And the Jewish people come out of the sea. The waves throw the Egyptians onto the shore, and the people see with their own eyes: they will never see these Egyptians again. They see how great God Almighty's power is, and they believe in God Almighty, and in Moses, His servant."
+  },
+  {
+   "id": 13,
+   "kind": "cta",
+   "refs": [],
+   "text": "If you want more Bible stories like this one, follow the channel."
+  }
+ ]
+}

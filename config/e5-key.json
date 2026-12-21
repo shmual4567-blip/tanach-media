@@ -1,0 +1,30 @@
+{
+ "א": {
+  "engine": "BlueV3",
+  "voice": "ethan"
+ },
+ "ב": {
+  "engine": "BlueV3",
+  "voice": "jonathan"
+ },
+ "ג": {
+  "engine": "BlueV3",
+  "voice": "daniel"
+ },
+ "ד": {
+  "engine": "BlueV3",
+  "voice": "michael"
+ },
+ "ה": {
+  "engine": "BlueV3",
+  "voice": "adam"
+ },
+ "ו": {
+  "engine": "BlueV3",
+  "voice": "ariel"
+ },
+ "ז": {
+  "engine": "BlueV3",
+  "voice": "david"
+ }
+}

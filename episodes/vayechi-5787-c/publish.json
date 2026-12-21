@@ -1,0 +1,89 @@
+{
+ "episode": "vayechi-5787-c",
+ "part": 3,
+ "status": "see publish/approvals.json",
+ "default_language": "en",
+ "category": "Education",
+ "made_for_kids": false,
+ "synthetic_content_disclosure": true,
+ "schedule": {
+  "timezone": "America/Argentina/Buenos_Aires",
+  "publish_at": "2026-12-24T12:00",
+  "note": "שבוע פרשת ויחי (שבת 26.12.2026): ראשון 20.12, שלישי 22.12, חמישי 24.12."
+ },
+ "audio_tracks": {
+  "en": "main audio of the uploaded video",
+  "he": "owner adds as audio track in YouTube Studio (API cannot)",
+  "es": "owner adds as audio track in YouTube Studio (API cannot)"
+ },
+ "title": {
+  "he": "הכתרים על הארון | ויחי, חלק ג׳",
+  "en": "Crowns on the Coffin | Vayechi, Part 3",
+  "es": "Coronas sobre el ataúd | Vayeji, parte 3"
+ },
+ "description": {
+  "he": "הלוויה של יעקב, המלכים שתלו את הכתרים שלהם על הארון, ויוסף שמרגיע את האחים.\n\nמקורות: בראשית נ, ופירוש רש״י.\n\nנוסח המקרא ופירוש רש״י: ויקיטקסט, CC BY-SA 4.0. קריינות: BlueTTS (MIT, קול מ-LibriTTS-R, CC BY 4.0) ו-Kokoro-82M (Apache-2.0).\nהסרטון הופק בעזרת בינה מלאכותית (ציור, קריינות ותרגום), ונבדק מול המקורות.",
+  "en": "Jacob's funeral, the kings who hung their crowns on his coffin, and Joseph comforting his brothers.\n\nSources: Genesis 50, with Rashi.\n\nTorah text and Rashi: Hebrew Wikisource, CC BY-SA 4.0. Narration: BlueTTS (MIT, voice from LibriTTS-R, CC BY 4.0) and Kokoro-82M (Apache-2.0).\nMade with the help of AI (drawing, narration and translation) and checked against the sources.",
+  "es": "El funeral de Jacob, los reyes que colgaron sus coronas en el ataúd, y José consolando a sus hermanos.\n\nFuentes: Génesis 50, con Rashi.\n\nTexto de la Torá y Rashi: Wikisource en hebreo, CC BY-SA 4.0. Narración: BlueTTS (MIT, voz de LibriTTS-R, CC BY 4.0) y Kokoro-82M (Apache-2.0).\nHecho con ayuda de inteligencia artificial (dibujo, narración y traducción) y verificado con las fuentes."
+ },
+ "tags": {
+  "he": [
+   "פרשת השבוע",
+   "ויחי",
+   "יוסף ואחיו",
+   "מערת המכפלה",
+   "סיפורי תורה"
+  ],
+  "en": [
+   "Torah stories",
+   "Bible stories",
+   "Joseph",
+   "Jacob",
+   "Vayechi"
+  ],
+  "es": [
+   "historias de la Biblia",
+   "José",
+   "Jacob",
+   "Torá",
+   "Vayeji"
+  ]
+ },
+ "thumbnail": "thumbs/thumb.en-es.png",
+ "thumb": {
+  "beat": 5,
+  "p": 0.95,
+  "dx": -760,
+  "en": [
+   "Crowns on",
+   "the Coffin"
+  ],
+  "es": [
+   "Coronas en",
+   "el ataúd"
+  ],
+  "badge": "Vayechi · Part 3 · Parte 3",
+  "scale": 1.2,
+  "dy": 15
+ },
+ "shorts": [
+  {
+   "id": "short1",
+   "beats": [
+    5,
+    6
+   ],
+   "title": {
+    "he": "הכתרים על הארון",
+    "en": "Crowns on the Coffin",
+    "es": "Coronas sobre el ataúd"
+   },
+   "publish_at": "2026-12-24T18:00",
+   "langs": [
+    "he",
+    "en",
+    "es"
+   ]
+  }
+ ]
+}

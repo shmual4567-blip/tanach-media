@@ -28,7 +28,7 @@ const W = 1080, H = 1920, VW = 1080 * 1080 / 1920; // crop width in scene units
   const libs = fs.readdirSync(path.join(root, 'engine')).filter((f) => /^lib-.*\.js$/.test(f)).sort().map((f) => `<script src="file://${root}/engine/${f}"></script>`).join('');
   const html = `<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="file://${root}/design/fonts/fonts.css">
 <style>html,body{margin:0;background:#F2EDE3}#v,#s{position:absolute;left:0;top:0;width:${W}px;height:${H}px}</style>
-<script>window.TIMELINE=${JSON.stringify(tl)}</script><script src="file://${root}/engine/core.js"></script><script src="file://${root}/engine/props.js"></script>${libs}<script src="file://${path.resolve(sceneArg)}"></script></head>
+<script>window.NO_AUTOCAM=true;window.TIMELINE=${JSON.stringify(tl)}</script><script src="file://${root}/engine/core.js"></script><script src="file://${root}/engine/props.js"></script>${libs}<script src="file://${path.resolve(sceneArg)}"></script></head>
 <body><div id="v"></div><div id="s"></div></body></html>`;
   const tmp = path.join(frames, '_s.html'); fs.writeFileSync(tmp, html);
   const br = await chromium.launch(); const p = await br.newPage(); await p.setViewportSize({ width: W, height: H });

@@ -233,7 +233,7 @@
       if (det >= 2) s += line([[hx - r * 0.98, hy - r * 0.36], [hx, hy - r * 0.52], [hx + r * 0.98, hy - r * 0.36]], { w: 8, color: f.band ?? T.deepBlue, seed: seed + 83 });
     }
     s += `</g></g>`;
-    return { svg: s, hands: { l: A.hand, r: B.hand }, shoulders: { l: A.shoulder, r: B.shoulder }, head: [hx, hy], top: hy - r };
+    return { svg: `<g class="fig">${s}</g>`, hands: { l: A.hand, r: B.hand }, shoulders: { l: A.shoulder, r: B.shoulder }, head: [hx, hy], top: hy - r };
   }
 
   // ---------- scenery & props ----------

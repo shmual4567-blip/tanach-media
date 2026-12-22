@@ -70,7 +70,7 @@
   };
   S[9] = (p, t) => { // silver, gold and clothing; the Egyptians give even more
     let s = E.ground(W, G, { seed: 1209 }) + E.house(1550, G, 320, 220);
-    s += E.person('hebrew', 700, G, { H: 88, facing: 1, expr: 'joy', arms: { l: [50, 25], r: [50, 25] } }).svg + egy(1020, { expr: 'neutral', arms: { l: [50, 25], r: [50, 25] } }).svg;
+    s += E.person('hebrew', 700, G, { H: 88, facing: 1, expr: 'joy', arms: { l: [28, 12], r: [28, 12] } }).svg + egy(1020, { expr: 'neutral', arms: { l: [28, 12], r: [28, 12] } }).svg;
     const n = Math.round(lerp(1, 6, seg(p, 0.2, 0.9)));
     for (let i = 0; i < n; i++) s += E.vessel(820 + (i % 3) * 60, G - 140 - Math.floor(i / 3) * 60, 0.8, i % 2 === 0, 12091 + i);
     return s;

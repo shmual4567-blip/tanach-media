@@ -43,7 +43,7 @@
     s += E.bricks(760, G, Math.round(lerp(4, 18, p)), 1);
     for (let i = 0; i < 3; i++) {
       const x = 260 + i * 170, k = Math.sin(t * 3 + i);
-      s += E.person('hebrew', x, G, { H: 70, facing: 1, expr: 'sad', tilt: 10 + k * 4, arms: { l: [40, 40], r: [40, 40] }, seed: 481 + i * 9 }).svg;
+      s += E.person('hebrew', x, G, { H: 70, facing: 1, expr: 'sad', tilt: 10 + k * 4, arms: { l: [28, 12], r: [28, 12] }, seed: 481 + i * 9 }).svg;
     }
     s += E.person('taskmaster', 1080, G, { H: 84, facing: -1, expr: 'firm', arms: { l: [12, 4], r: [130 + Math.sin(t * 4) * 10, -20] } }).svg;
     return s;
@@ -94,11 +94,11 @@
   S[12] = (p, t) => { // the mother prepares the basket and sets it among the reeds
     let s = E.ground(W, G, { seed: 513 }) + river(t, 900, 1940);
     if (p < 0.5) {
-      s += mother(560, { arms: { l: [35, 30], r: [35, 30] }, tilt: 8 }).svg + E.basket(760, G - 6, 1.1, { baby: p > 0.3, float: 0 });
+      s += mother(560, { arms: { l: [28, 12], r: [28, 12] }, tilt: 8 }).svg + E.basket(760, G - 6, 1.1, { baby: p > 0.3, float: 0 });
       if (p < 0.3) s += E.line([[700, G - 60], [820, G - 40]], { w: 10, color: '#2B2B2B', seed: 5131, opacity: 0.8 });
     } else {
       const k = ease(seg(p, 0.5, 0.9));
-      s += mother(lerp(760, 880, k), { arms: { l: [40, 40], r: [40, 40] }, tilt: 12 }).svg;
+      s += mother(lerp(760, 880, k), { arms: { l: [28, 12], r: [28, 12] }, tilt: 12 }).svg;
       s += E.basket(lerp(980, 1180, k), lerp(G - 6, WY + 14, k), 1.1, { baby: true, t, float: k });
       s += E.reeds(1080, 1360, WY + 10, t, { seed: 5133, h: 190 });
     }
@@ -118,13 +118,13 @@
     let s = E.ground(W, G, { seed: 515 });
     s += E.basket(860, G - 2, 1.8, { baby: true, float: 0 });
     if (p > 0.2) for (let i = 0; i < 2; i++) s += E.drop(820 + i * 40, G - 120 + ((t * 40 + i * 15) % 30), 0.45, T.water);
-    s += batya(1120, { tilt: 14, arms: { l: [35, 25], r: [35, 25] } }).svg;
+    s += batya(1120, { tilt: 14, arms: { l: [28, 12], r: [28, 12] } }).svg;
     if (p > 0.6) s += E.heart(1180, 380, 26);
     return s;
   };
   S[15] = (p, t) => { // Miriam offers a Hebrew nurse and runs to bring the mother
     let s = E.ground(W, G, { seed: 516 });
-    s += batya(1300, { arms: { l: [35, 30], r: [35, 30] } }).svg + E.baby(1240, G - 230, 1);
+    s += batya(1300, { arms: { l: [28, 12], r: [28, 12] } }).svg + E.baby(1240, G - 230, 1);
     if (p < 0.45) s += miriam(1000, { facing: 1, arms: { l: [12, 4], r: [100, -20] } }).svg;
     else { const k = ease(seg(p, 0.45, 0.8)); s += miriam(lerp(1000, 600, k), { facing: k < 1 ? -1 : 1, ...walkLegs(t * 1.6, k < 1, 26) }).svg + mother(lerp(380, 1010, ease(seg(p, 0.7, 1))), { ...walkLegs(t, p < 0.98) }).svg; }
     return s;

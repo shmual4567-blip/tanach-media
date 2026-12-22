@@ -87,7 +87,7 @@
     s += E.line([[1010, G], [1010, 160]], { w: 6, color: T.gold, seed: 8131 }) + `<circle cx="1700" cy="200" r="60" fill="${T.goldSoft}"/>` + goshen(1150, 1850);
     return s;
   };
-  S[14] = (p, t) => court(pharaoh(1700, { expr: 'sad', tilt: 10, arms: { l: [40, 20], r: [40, 20] } }).svg + moshe(560).svg + aharon(380).svg + E.hail(0, 1300, 60, 260, t, 10, 0.4));
+  S[14] = (p, t) => court(pharaoh(1700, { expr: 'sad', tilt: 10, arms: { l: [28, 12], r: [28, 12] } }).svg + moshe(560).svg + aharon(380).svg + E.hail(0, 1300, 60, 260, t, 10, 0.4));
   S[15] = (p, t) => { // outside the city Moshe spreads his hands; everything stops in mid-air
     const k = ease(seg(p, 0.3, 0.6));
     let s = E.ground(W, G, { seed: 815 }) + E.city(1550, G, 520) + E.storm(W, 1 - k) + P.light(700, k, 've');

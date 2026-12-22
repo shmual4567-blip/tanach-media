@@ -70,7 +70,7 @@
     const k = o.k ?? 1;
     return E.figure({ kind: 'robe', x: x + 5 * k, ground: G - 95 * k + (o.sink ?? 0), H: 70 * k, facing: o.dir ?? -1, expr: o.expr ?? 'firm', head: 'cloth',
       headColor: o.headColor ?? T.clothWhite, band: o.band ?? T.terracotta, cloth: o.cloth ?? T.clothWhite, cloth2: o.cloth2, belt: o.belt ?? T.gold, skin: T.skin3, detail: 2, seed: o.seed ?? 601,
-      arms: o.arms ?? { l: [35, 35], r: [35, 35] }, lw: 5 * Math.max(0.7, k) }).svg;
+      arms: o.arms ?? { l: [28, 12], r: [28, 12] }, lw: 5 * Math.max(0.7, k) }).svg;
   }
 
   function pillarCloud(x, top, bottom, o = {}) { // one puffy column outline with a few inner curls

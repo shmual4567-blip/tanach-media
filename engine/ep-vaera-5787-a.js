@@ -35,12 +35,12 @@
   S[4] = (p, t) => { // the people too tired to listen
     let s = E.ground(W, G, { seed: 604 }) + E.city(1450, G, 600, { scaffold: true }) + E.bricks(1050, G, 12, 1);
     s += moshe(380, { arms: { l: [12, 4], r: [100, -20] } }).svg;
-    for (let i = 0; i < 4; i++) s += E.person('hebrew', 640 + i * 120, G, { H: 70, facing: -1, expr: 'sad', tilt: 14 + Math.sin(t * 2 + i) * 3, arms: { l: [50, 30], r: [50, 30] }, seed: 481 + i * 9 }).svg;
+    for (let i = 0; i < 4; i++) s += E.person('hebrew', 640 + i * 120, G, { H: 70, facing: -1, expr: 'sad', tilt: 14 + Math.sin(t * 2 + i) * 3, arms: { l: [28, 12], r: [28, 12] }, seed: 481 + i * 9 }).svg;
     return s;
   };
   S[5] = (p, t) => { // "go to Pharaoh" — "how will he listen? speaking is hard for me"
     let s = E.ground(W, G, { seed: 605 }) + P.light(1200, 0.7, 'pb');
-    s += moshe(820, { tilt: p > 0.4 ? 8 : 0, arms: p > 0.4 ? { l: [40, 30], r: [40, 30] } : { l: [12, 4], r: [12, 4] } }).svg;
+    s += moshe(820, { tilt: p > 0.4 ? 8 : 0, arms: p > 0.4 ? { l: [28, 12], r: [28, 12] } : { l: [12, 4], r: [12, 4] } }).svg;
     if (p > 0.45) s += E.bubble(560, 330, 240, 140, E.person('pharaoh', 560, 380, { H: 26, facing: 1, expr: 'firm' }).svg);
     return s;
   };

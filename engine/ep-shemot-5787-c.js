@@ -7,7 +7,7 @@
   const moshe = (x, o = {}) => E.person('moshe', x, G, { H: 100, facing: 1, ...o });
   const aharon = (x, o = {}) => E.person('aharon', x, G, { H: 104, facing: 1, ...o });
   const pharaoh = (x, o = {}) => E.person('pharaoh', x, G, { H: 96, facing: -1, ...o });
-  const gather = (x0, n, t, o = {}) => { let s = ''; for (let i = 0; i < n; i++) { const x = x0 + i * 210, b = Math.sin(t * 2 + i) * 6; s += E.person('hebrew', x, G, { H: 66, facing: 1, tilt: 24 + b, expr: 'sad', arms: { l: [22, 60], r: [26, 64] }, seed: 481 + i * 9, ...o }).svg + E.straw(x + 80, G, 0.9, t + i); } return s; };
+  const gather = (x0, n, t, o = {}) => { let s = ''; for (let i = 0; i < n; i++) { const x = x0 + i * 210, b = Math.sin(t * 2 + i) * 6; s += E.person('hebrew', x, G, { H: 66, facing: 1, tilt: 24 + b, expr: 'sad', arms: { l: [28, 12], r: [28, 12] }, seed: 481 + i * 9, ...o }).svg + E.straw(x + 80, G, 0.9, t + i); } return s; };
 
   const S = {};
   S[1] = (p, t) => { // all over Egypt people bend down gathering straw

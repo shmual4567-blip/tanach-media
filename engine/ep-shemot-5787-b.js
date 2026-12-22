@@ -45,7 +45,7 @@
     let s = E.ground(W, G, { seed: 606 });
     s += E.person('hebrew', 1080, G, { H: 84, facing: 1, expr: 'firm', arms: { l: [12, 4], r: [p < 0.4 ? 150 : 60, -20] }, seed: 487 }).svg;
     s += E.person('hebrew', 1260, G, { H: 80, facing: -1, expr: 'worry', seed: 499 }).svg;
-    s += E.person('mosheYoung', 700, G, { H: 98, facing: 1, arms: p < 0.5 ? { l: [12, 4], r: [80, -10] } : { l: [40, 20], r: [40, 20] }, tilt: p > 0.7 ? -8 : 0 }).svg;
+    s += E.person('mosheYoung', 700, G, { H: 98, facing: 1, arms: p < 0.5 ? { l: [12, 4], r: [80, -10] } : { l: [28, 12], r: [28, 12] }, tilt: p > 0.7 ? -8 : 0 }).svg;
     return s;
   };
   S[6] = (p, t) => { // he flees to Midian and sits by a well
@@ -89,7 +89,7 @@
   };
   S[11] = (p, t) => { // at the bush: "Moshe, Moshe" — "Here I am"; he takes off his shoes
     let s = E.ground(W, G, { seed: 613 }) + E.burningBush(BX, G, t, 1, 1.2);
-    s += moshe(820, { tilt: p > 0.6 ? 14 : 0, arms: p > 0.6 ? { l: [40, 60], r: [40, 60] } : { l: [12, 4], r: [12, 4] } }).svg;
+    s += moshe(820, { tilt: p > 0.6 ? 14 : 0, arms: p > 0.6 ? { l: [28, 12], r: [28, 12] } : { l: [12, 4], r: [12, 4] } }).svg;
     if (p > 0.65) s += E.shape([[640, G - 8], [700, G - 8], [700, G], [640, G]], { fill: T.wood, w: 3, seed: 6131 }) + E.shape([[600, G - 8], [636, G - 8], [636, G], [600, G]], { fill: T.wood, w: 3, seed: 6133 });
     return s;
   };
@@ -125,7 +125,7 @@
   };
   S[16] = (p, t) => { // seven days; "I am not a man of words" — "Who gives man a mouth?"
     let s = E.ground(W, G, { seed: 618 }) + E.burningBush(BX, G, t, 1, 1.2);
-    s += moshe(820, { tilt: 6, arms: { l: [40, 30], r: [40, 30] } }).svg;
+    s += moshe(820, { tilt: 6, arms: { l: [28, 12], r: [28, 12] } }).svg;
     for (let i = 0; i < 7; i++) s += E.circle(300 + i * 44, 220, 14, { fill: i < 1 + Math.floor(p * 7) ? T.goldSoft : 'none', w: 3.5, seed: 6181 + i });
     return s;
   };

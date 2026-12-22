@@ -13,7 +13,7 @@
   const hillScene = (p, t, up, o = {}) => {
     let s = E.ground(W, G, { seed: 1501 }) + E.hill(520, G, 820, 250);
     if (o.stone) s += E.seatStone(520, HY + 6, 1.2);
-    const mo = E.figure({ ...E.CAST.moshe, x: 520, ground: HY + (o.stone ? -30 : 0), H: 90, facing: 1, arms: up ? { l: [35, 10], r: [35, 10] } : { l: [40, 30], r: [40, 30] } });
+    const mo = E.figure({ ...E.CAST.moshe, x: 520, ground: HY + (o.stone ? -30 : 0), H: 90, facing: 1, arms: up ? { l: [35, 10], r: [35, 10] } : { l: [28, 12], r: [28, 12] } });
     if (o.helpers) s += E.figure({ ...E.CAST.aharon, x: 390, ground: HY, H: 86, facing: 1, arms: { l: [12, 4], r: [150, -70] } }).svg + E.figure({ ...E.CAST.chur, x: 650, ground: HY, H: 84, facing: -1, arms: { l: [12, 4], r: [150, -70] } }).svg;
     s += mo.svg;
     // battle below: Israel (left) pushes right while hands are up

@@ -12,7 +12,7 @@
   // darkness scene: Egyptians frozen in the dark on the left, a lit Jewish home on the right
   const dark = (p, t, k) => {
     let s = E.ground(W, G, { seed: 1002 }) + E.house(420, G, 280, 210);
-    s += egy(700, { facing: 1, expr: 'worry', arms: { l: [45, 30], r: [45, 30] } }).svg + E.person('egyptian', 860, G, { H: 60, facing: -1, expr: 'worry', seed: 207, tilt: 30 }).svg;
+    s += egy(700, { facing: 1, expr: 'worry', arms: { l: [28, 12], r: [28, 12] } }).svg + E.person('egyptian', 860, G, { H: 60, facing: -1, expr: 'worry', seed: 207, tilt: 30 }).svg;
     s += E.darkness(1180, k) ;
     s += E.lightPool(1500, G - 150, 330, 1) + E.tent(1600, G, 300, { detail: 2 }) + E.crowd({ x0: 1260, x1: 1520, G, n: 3, rows: 1, H: 50, facing: -1, expr: 'joy' });
     return s;

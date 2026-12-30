@@ -56,7 +56,7 @@
     r += shape([[x - 60, G - 180], [x - 60, G - 300], [x + 60, G - 300], [x + 60, G - 180]], { fill: T.sandDark, w: 5, seed: 3603 });
     for (let i = 0; i < 6; i++) r += shape([[x - w / 2 + 20 + i * w / 6, G - 180], [x - w / 2 + 20 + i * w / 6, G - 205], [x - w / 2 + 50 + i * w / 6, G - 205], [x - w / 2 + 50 + i * w / 6, G - 180]], { fill: T.sand, w: 4, seed: 3610 + i });
     for (let i = 1; i < 4; i++) r += line([[x - w / 2, G - i * 45], [x + w / 2, G - i * 45]], { w: 2.5, color: T.sandDark, seed: 3620 + i });
-    if (o.scaffold) r += line([[x + w / 2 - 40, G], [x + w / 2 - 40, G - 260]], { w: 6, color: T.wood, seed: 3631 }) + line([[x + w / 2 - 110, G], [x + w / 2 - 110, G - 260]], { w: 6, color: T.wood, seed: 3633 }) + line([[x + w / 2 - 120, G - 200], [x + w / 2 - 30, G - 200]], { w: 6, color: T.wood, seed: 3635 });
+    // scaffold removed 30.12: two poles + crossbar could read as a cross (owner rule: never anything resembling a cross)
     return r;
   }
   function bush(x, G, s = 1) { // a low thorn bush (sneh)

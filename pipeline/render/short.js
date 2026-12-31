@@ -8,7 +8,7 @@ const tl = JSON.parse(fs.readFileSync(tlArg, 'utf8'));
 const sh = JSON.parse(fs.readFileSync(path.join(epDir, 'shorts.json'), 'utf8')).shorts.find((s) => s.id === sid);
 const script = JSON.parse(fs.readFileSync(path.join(epDir, `script.${lang}.json`), 'utf8'));
 const beats = sh.beats.map((id) => tl.beats.find((b) => b.id === id));
-const T0 = beats[0].start, T1 = beats[beats.length - 1].start + beats[beats.length - 1].dur, END = 2.2, DUR = T1 - T0 + END;
+const T0 = beats[0].start, T1 = beats[beats.length - 1].start + beats[beats.length - 1].dur, END = sh.auto ? 1.6 : 2.2, DUR = T1 - T0 + END;
 // subtitle cues: split each beat's text into short chunks, timed by character share of that language's narration length
 const cues = [];
 for (const b of beats) {
@@ -33,10 +33,39 @@ const W = 1080, H = 1920, VW = 1080 * 1080 / 1920; // crop width in scene units
   const tmp = path.join(frames, '_s.html'); fs.writeFileSync(tmp, html);
   const br = await chromium.launch(); const p = await br.newPage(); await p.setViewportSize({ width: W, height: H });
   await p.goto('file://' + path.resolve(tmp)); await p.evaluate(async () => { await document.fonts.load('800 40px Heebo', 'אב'); });
+  // auto framing (sh.auto): per beat, shots of ~4s alternating group / single-figure close-up, with a slow push-in
+  const plans = {};
+  const boxesAt = (tt) => p.evaluate((tt) => {
+    const m = document.createElement('div'); m.style.cssText = 'position:absolute;left:-6000px;top:0;width:1920px;height:1080px;overflow:hidden'; document.body.appendChild(m);
+    m.innerHTML = Clip.frame(tt); const sv = m.querySelector('svg'); const base = sv.getBoundingClientRect(), k = 1920 / base.width;
+    const r = [...m.querySelectorAll('g.fig')].map((e) => { const q = e.getBoundingClientRect(); return { x: (q.left - base.left) * k, w: q.width * k, h: q.height * k }; }).filter((q) => q.w > 8 && q.h > 40 && q.x + q.w > 40 && q.x < 1880);
+    m.remove(); return r;
+  }, tt);
+  const planFor = async (b, last) => {
+    if (plans[b.id]) return plans[b.id];
+    const n = last ? 1 : Math.max(1, Math.round(b.dur / 4)), shots = [];
+    for (let k = 0; k < n; k++) {
+      const bx = last ? [] : await boxesAt(b.start + b.dur * (k + 0.5) / n);
+      let cx = 960, Z = 0.56;
+      if (last) { cx = 1360; Z = 0.52; } // CTA scene: figure + subscribe/like/comment icons on the right half
+      else if (bx.length) {
+        const f = bx[Math.floor(k / 2) % bx.length];
+        if (k % 2 === 1) { cx = f.x + f.w / 2; Z = Math.min(1.35, Math.max(0.8, VW / (f.w + 300))); }
+        else { const x0 = Math.min(...bx.map((q) => q.x)), x1 = Math.max(...bx.map((q) => q.x + q.w)); cx = (x0 + x1) / 2; Z = Math.min(1.1, Math.max(0.56, VW / (x1 - x0 + 200))); }
+      }
+      shots.push({ a: b.dur * k / n, b: b.dur * (k + 1) / n, cx, Z });
+    }
+    return (plans[b.id] = shots);
+  };
   const draw = async (lt) => {
     const tt = T0 + Math.min(lt, T1 - T0 - 0.01);
     const b = [...beats].reverse().find((x) => tt >= x.start) || beats[0];
-    const cx = sh.cx[String(b.id)] ?? 960;
+    let cx = sh.cx[String(b.id)] ?? 960, Zb = sh.zoom ?? 1.25;
+    if (sh.auto) {
+      const P = await planFor(b, b === beats[beats.length - 1]), bl = tt - b.start, s = P.find((q) => bl < q.b) || P[P.length - 1];
+      const q = Math.min(1, Math.max(0, (bl - s.a) / (s.b - s.a)));
+      Zb = s.Z * (1 + 0.06 * q); const half = VW / 2 / Zb; cx = half >= 960 ? 960 : Math.min(1920 - half, Math.max(half, s.cx));
+    }
     const cue = cues.find((c) => lt >= c.a && lt < c.b);
     await p.evaluate(({ tt, cx, VW, cue, lt, T, W, H, Z, SUBY }) => {
       let svg = Clip.frame(tt).replace(/width="1920" height="1080" viewBox="0 0 1920 1080"/, `width="${W}" height="${H}" viewBox="${cx - VW / 2 / Z} ${1051 - 1080 / Z} ${VW / Z} ${1080 / Z}" preserveAspectRatio="xMidYMid slice"`);
@@ -52,7 +81,7 @@ const W = 1080, H = 1920, VW = 1080 * 1080 / 1920; // crop width in scene units
         html = `<div style="position:absolute;left:70px;width:${W - 140}px;top:${top}px;text-align:center"><span dir="${dir}" style="display:inline-block;padding:10px 28px 16px;border-radius:28px;background:rgba(242,237,227,0.9);font-family:Heebo;font-weight:800;font-size:${fs}px;line-height:1.15;color:${E.T.subtitle};text-shadow:${sh.join(',')}">${cue.text.replace(/&/g, '&amp;').replace(/</g, '&lt;')}</span></div>`;
       }
       document.getElementById('s').innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" style="position:absolute;left:0;top:0">${s}</svg>` + html;
-    }, { tt, cx, VW, cue, lt, T: T0, W, H, Z: sh.zoom ?? 1.25, SUBY: sh.subY ?? 0.745 });
+    }, { tt, cx, VW, cue, lt, T: T0, W, H, Z: Zb, SUBY: sh.subY ?? 0.745 });
   };
   if (prev === '--preview') {
     for (const q of [0.15, 0.4, 0.7, 0.98]) { await draw(DUR * q); await p.screenshot({ path: path.join(outDir, `${sid}-${lang}-${Math.round(q * 100)}.png`) }); }

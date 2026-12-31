@@ -21,6 +21,37 @@
     "en": "Full story on the channel",
     "es": "La historia completa en el canal"
    }
+  },
+  {
+   "id": "full",
+   "beats": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "auto": true,
+   "cx": {},
+   "subY": 0.16,
+   "end": {
+    "he": "תעקבו לסיפור הבא",
+    "en": "Follow for the next story",
+    "es": "Sigue para la próxima historia"
+   }
   }
  ]
 }
